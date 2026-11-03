@@ -1,0 +1,2592 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 70,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s02.mp3 at 8.4-180s, assets/vo/s03.mp3 at 20.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s02.mp3 at 8.4-180s, assets/vo/s04.mp3 at 35.6-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s02.mp3 at 8.4-180s, assets/vo/s05.mp3 at 50.6-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s02.mp3 at 8.4-180s, assets/vo/s06.mp3 at 60.6-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s02.mp3 at 8.4-180s, assets/vo/s07.mp3 at 72.5-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s02.mp3 at 8.4-180s, assets/vo/s08.mp3 at 94.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s02.mp3 at 8.4-180s, assets/vo/s09.mp3 at 104.6-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s02.mp3 at 8.4-180s, assets/vo/s10.mp3 at 122.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s02.mp3 at 8.4-180s, assets/vo/s11.mp3 at 134.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s02.mp3 at 8.4-180s, assets/vo/s12.mp3 at 142.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s02.mp3 at 8.4-180s, assets/vo/s14.mp3 at 160.5-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s03.mp3 at 20.4-180s, assets/vo/s04.mp3 at 35.6-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s03.mp3 at 20.4-180s, assets/vo/s05.mp3 at 50.6-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s03.mp3 at 20.4-180s, assets/vo/s06.mp3 at 60.6-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s03.mp3 at 20.4-180s, assets/vo/s07.mp3 at 72.5-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s03.mp3 at 20.4-180s, assets/vo/s08.mp3 at 94.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s03.mp3 at 20.4-180s, assets/vo/s09.mp3 at 104.6-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s03.mp3 at 20.4-180s, assets/vo/s10.mp3 at 122.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s03.mp3 at 20.4-180s, assets/vo/s11.mp3 at 134.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s03.mp3 at 20.4-180s, assets/vo/s12.mp3 at 142.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s03.mp3 at 20.4-180s, assets/vo/s14.mp3 at 160.5-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s04.mp3 at 35.6-180s, assets/vo/s05.mp3 at 50.6-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s04.mp3 at 35.6-180s, assets/vo/s06.mp3 at 60.6-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s04.mp3 at 35.6-180s, assets/vo/s07.mp3 at 72.5-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s04.mp3 at 35.6-180s, assets/vo/s08.mp3 at 94.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s04.mp3 at 35.6-180s, assets/vo/s09.mp3 at 104.6-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s04.mp3 at 35.6-180s, assets/vo/s10.mp3 at 122.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s04.mp3 at 35.6-180s, assets/vo/s11.mp3 at 134.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s04.mp3 at 35.6-180s, assets/vo/s12.mp3 at 142.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s04.mp3 at 35.6-180s, assets/vo/s14.mp3 at 160.5-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s05.mp3 at 50.6-180s, assets/vo/s06.mp3 at 60.6-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s05.mp3 at 50.6-180s, assets/vo/s07.mp3 at 72.5-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s05.mp3 at 50.6-180s, assets/vo/s08.mp3 at 94.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s05.mp3 at 50.6-180s, assets/vo/s09.mp3 at 104.6-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s05.mp3 at 50.6-180s, assets/vo/s10.mp3 at 122.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s05.mp3 at 50.6-180s, assets/vo/s11.mp3 at 134.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s05.mp3 at 50.6-180s, assets/vo/s12.mp3 at 142.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s05.mp3 at 50.6-180s, assets/vo/s14.mp3 at 160.5-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s06.mp3 at 60.6-180s, assets/vo/s07.mp3 at 72.5-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s06.mp3 at 60.6-180s, assets/vo/s08.mp3 at 94.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s06.mp3 at 60.6-180s, assets/vo/s09.mp3 at 104.6-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s06.mp3 at 60.6-180s, assets/vo/s10.mp3 at 122.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s06.mp3 at 60.6-180s, assets/vo/s11.mp3 at 134.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s06.mp3 at 60.6-180s, assets/vo/s12.mp3 at 142.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s06.mp3 at 60.6-180s, assets/vo/s14.mp3 at 160.5-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s07.mp3 at 72.5-180s, assets/vo/s08.mp3 at 94.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s07.mp3 at 72.5-180s, assets/vo/s09.mp3 at 104.6-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s07.mp3 at 72.5-180s, assets/vo/s10.mp3 at 122.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s07.mp3 at 72.5-180s, assets/vo/s11.mp3 at 134.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s07.mp3 at 72.5-180s, assets/vo/s12.mp3 at 142.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s07.mp3 at 72.5-180s, assets/vo/s14.mp3 at 160.5-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s08.mp3 at 94.4-180s, assets/vo/s09.mp3 at 104.6-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s08.mp3 at 94.4-180s, assets/vo/s10.mp3 at 122.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s08.mp3 at 94.4-180s, assets/vo/s11.mp3 at 134.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s08.mp3 at 94.4-180s, assets/vo/s12.mp3 at 142.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s08.mp3 at 94.4-180s, assets/vo/s14.mp3 at 160.5-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s09.mp3 at 104.6-180s, assets/vo/s10.mp3 at 122.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s09.mp3 at 104.6-180s, assets/vo/s11.mp3 at 134.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s09.mp3 at 104.6-180s, assets/vo/s12.mp3 at 142.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s09.mp3 at 104.6-180s, assets/vo/s14.mp3 at 160.5-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s10.mp3 at 122.4-180s, assets/vo/s11.mp3 at 134.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s10.mp3 at 122.4-180s, assets/vo/s12.mp3 at 142.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s10.mp3 at 122.4-180s, assets/vo/s14.mp3 at 160.5-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s11.mp3 at 134.4-180s, assets/vo/s12.mp3 at 142.4-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s11.mp3 at 134.4-180s, assets/vo/s14.mp3 at 160.5-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo/s12.mp3 at 142.4-180s, assets/vo/s14.mp3 at 160.5-180s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"s05-big\"> has data-start=\"4.2\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#s05-big",
+        "dataAttributes": {},
+        "sourceFile": "/Users/edward/Github/EdwardZehuaZhang/sprig-film/compositions/s05.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"4.2\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/edward/Github/EdwardZehuaZhang/sprig-film/compositions/s05.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"s07-c1\"> has data-start=\"4\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#s07-c1",
+        "dataAttributes": {},
+        "sourceFile": "/Users/edward/Github/EdwardZehuaZhang/sprig-film/compositions/s07.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"4\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"s09-c1\"> has data-start=\"3\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#s09-c1",
+        "dataAttributes": {},
+        "sourceFile": "/Users/edward/Github/EdwardZehuaZhang/sprig-film/compositions/s09.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"3\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      }
+    ],
+    "filesScanned": 17
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 2,
+    "warningCount": 0,
+    "infoCount": 11,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 21.557,
+        "selector": "svg.full > text:nth-of-type(4)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 462.42,
+          "top": 913,
+          "right": 657.58,
+          "bottom": 946,
+          "width": 195.16,
+          "height": 33
+        },
+        "containerSelector": "#cap3 > span:nth-of-type(1)",
+        "text": "Private Peace",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s03.html",
+        "bbox": {
+          "x": 462.42,
+          "y": 913,
+          "width": 195.16,
+          "height": 33
+        },
+        "firstSeen": 21.557,
+        "lastSeen": 24.79,
+        "occurrences": 5,
+        "heldMs": 1078.000000000003,
+        "times": [
+          21.557,
+          22.057,
+          22.635,
+          23.713,
+          24.79
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 51.737,
+        "selector": "#s05-title",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 837.33,
+          "top": 851,
+          "right": 1082.67,
+          "bottom": 958,
+          "width": 245.34,
+          "height": 107
+        },
+        "containerSelector": "#cap10 > span:nth-of-type(1)",
+        "text": "Sprig",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s05.html",
+        "bbox": {
+          "x": 837.33,
+          "y": 851,
+          "width": 245.34,
+          "height": 107
+        },
+        "firstSeen": 51.737,
+        "lastSeen": 52.814,
+        "occurrences": 3,
+        "heldMs": 1076.9999999999982,
+        "times": [
+          51.737,
+          52.237,
+          52.814
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 30,
+        "selector": "svg.full > text:nth-of-type(4)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 462.42,
+          "top": 913,
+          "right": 657.58,
+          "bottom": 946,
+          "width": 195.16,
+          "height": 33
+        },
+        "containerSelector": "#cap4 > span:nth-of-type(1)",
+        "text": "Private Peace",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/s03.html",
+        "bbox": {
+          "x": 462.42,
+          "y": 913,
+          "width": 195.16,
+          "height": 33
+        },
+        "firstSeen": 30,
+        "lastSeen": 30,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          30
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 30,
+        "selector": "svg.full > text:nth-of-type(5)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": -41.7,
+          "top": 728,
+          "right": 240,
+          "bottom": 761,
+          "width": 281.7,
+          "height": 33
+        },
+        "containerSelector": "svg.full",
+        "text": "Authentic Relations",
+        "fixHint": "Text is 282px x 33px inside 1920px x 1080px and overflows by up to 42px; widen the container to at least ~1962px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 41.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s03.html",
+        "bbox": {
+          "x": -41.7,
+          "y": 728,
+          "width": 281.7,
+          "height": 33
+        },
+        "firstSeen": 30,
+        "lastSeen": 30,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          30
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 30,
+        "selector": "svg.full > text:nth-of-type(5)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -41.7,
+          "top": 728,
+          "right": 240,
+          "bottom": 761,
+          "width": 281.7,
+          "height": 33
+        },
+        "containerSelector": "#root",
+        "text": "Authentic Relations",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 41.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s03.html",
+        "bbox": {
+          "x": -41.7,
+          "y": 728,
+          "width": 281.7,
+          "height": 33
+        },
+        "firstSeen": 30,
+        "lastSeen": 30,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          30
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 30,
+        "selector": "svg.full > text:nth-of-type(5)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -41.7,
+          "top": 728,
+          "right": 240,
+          "bottom": 761,
+          "width": 281.7,
+          "height": 33
+        },
+        "containerSelector": "svg.full",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 41.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s03.html",
+        "bbox": {
+          "x": -41.7,
+          "y": 728,
+          "width": 281.7,
+          "height": 33
+        },
+        "firstSeen": 30,
+        "lastSeen": 30,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          30
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 70,
+        "selector": "#s06-c0-wrap",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -498.3,
+          "top": -378.71,
+          "right": 2378.44,
+          "bottom": 1239.46,
+          "width": 2876.74,
+          "height": 1618.16
+        },
+        "containerSelector": "#s06 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 498.3,
+          "right": 458.44,
+          "top": 378.71,
+          "bottom": 159.46
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s06.html",
+        "bbox": {
+          "x": -498.3,
+          "y": -378.71,
+          "width": 2876.74,
+          "height": 1618.16
+        },
+        "firstSeen": 70,
+        "lastSeen": 70,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          70
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 90,
+        "selector": "#s07-c0-wrap",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -38.4,
+          "top": -21.6,
+          "right": 1958.4,
+          "bottom": 1101.6,
+          "width": 1996.8,
+          "height": 1123.2
+        },
+        "containerSelector": "#s07 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 38.4,
+          "right": 38.4,
+          "top": 21.6,
+          "bottom": 21.6
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s07.html",
+        "bbox": {
+          "x": -38.4,
+          "y": -21.6,
+          "width": 1996.8,
+          "height": 1123.2
+        },
+        "firstSeen": 90,
+        "lastSeen": 90,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          90
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 90,
+        "selector": "#s07-c1-wrap",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 0,
+          "top": -796.05,
+          "right": 3761.47,
+          "bottom": 1319.78,
+          "width": 3761.47,
+          "height": 2115.83
+        },
+        "containerSelector": "#s07 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 1841.47,
+          "top": 796.05,
+          "bottom": 239.78
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s07.html",
+        "bbox": {
+          "x": 0,
+          "y": -796.05,
+          "width": 3761.47,
+          "height": 2115.83
+        },
+        "firstSeen": 90,
+        "lastSeen": 90,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          90
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 90,
+        "selector": "#s07-c1-wrap",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 0,
+          "top": -796.05,
+          "right": 3761.47,
+          "bottom": 1319.78,
+          "width": 3761.47,
+          "height": 2115.83
+        },
+        "containerSelector": "#s07 > div:nth-of-type(1)",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s07.html",
+        "bbox": {
+          "x": 0,
+          "y": -796.05,
+          "width": 3761.47,
+          "height": 2115.83
+        },
+        "firstSeen": 90,
+        "lastSeen": 90,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          90
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 110,
+        "selector": "#s09-c0-wrap",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -38.4,
+          "top": -21.6,
+          "right": 1958.4,
+          "bottom": 1101.6,
+          "width": 1996.8,
+          "height": 1123.2
+        },
+        "containerSelector": "#s09 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 38.4,
+          "right": 38.4,
+          "top": 21.6,
+          "bottom": 21.6
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s09.html",
+        "bbox": {
+          "x": -38.4,
+          "y": -21.6,
+          "width": 1996.8,
+          "height": 1123.2
+        },
+        "firstSeen": 110,
+        "lastSeen": 110,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          110
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 110,
+        "selector": "#s09-c1-wrap",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 0,
+          "top": -759.62,
+          "right": 3677.18,
+          "bottom": 1308.8,
+          "width": 3677.18,
+          "height": 2068.42
+        },
+        "containerSelector": "#s09 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 1757.18,
+          "top": 759.62,
+          "bottom": 228.8
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s09.html",
+        "bbox": {
+          "x": 0,
+          "y": -759.62,
+          "width": 3677.18,
+          "height": 2068.42
+        },
+        "firstSeen": 110,
+        "lastSeen": 110,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          110
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 110,
+        "selector": "#s09-c1-wrap",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 0,
+          "top": -759.62,
+          "right": 3677.18,
+          "bottom": 1308.8,
+          "width": 3677.18,
+          "height": 2068.42
+        },
+        "containerSelector": "#s09 > div:nth-of-type(1)",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s09.html",
+        "bbox": {
+          "x": 0,
+          "y": -759.62,
+          "width": 3677.18,
+          "height": 2068.42
+        },
+        "firstSeen": 110,
+        "lastSeen": 110,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          110
+        ]
+      }
+    ],
+    "duration": 180,
+    "samples": [
+      10,
+      30,
+      50,
+      70,
+      90,
+      110,
+      130,
+      150,
+      170
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 13,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 3.39:1; WCAG AA requires 4.5:1.",
+        "text": "S05 · 0:50 · app + drawings",
+        "fg": "rgb(78,150,113)",
+        "bg": "rgb(246,251,248)",
+        "ratio": 3.39,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(66,127,96)",
+        "large": false,
+        "selector": "#s05-tag",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s05.html",
+        "bbox": {
+          "x": 1448.078125,
+          "y": 64,
+          "width": 359.921875,
+          "height": 36
+        },
+        "time": 50,
+        "times": [
+          50
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 3.4:1; WCAG AA requires 4.5:1.",
+        "text": "S07 · 1:12 · real app",
+        "fg": "rgb(78,150,113)",
+        "bg": "rgb(247,251,249)",
+        "ratio": 3.4,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(66,127,96)",
+        "large": false,
+        "selector": "#s07-tag",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s07.html",
+        "bbox": {
+          "x": 1522.734375,
+          "y": 64,
+          "width": 285.265625,
+          "height": 36
+        },
+        "time": 90,
+        "times": [
+          90
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 3.33:1; WCAG AA requires 4.5:1.",
+        "text": "S10 · 2:02 · mock-up",
+        "fg": "rgb(78,150,113)",
+        "bg": "rgb(244,249,245)",
+        "ratio": 3.33,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(65,126,95)",
+        "large": false,
+        "selector": "#s10-tag",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s10.html",
+        "bbox": {
+          "x": 1535.171875,
+          "y": 64,
+          "width": 272.828125,
+          "height": 36
+        },
+        "time": 130,
+        "times": [
+          130
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 3.39:1; WCAG AA requires 4.5:1.",
+        "text": "S14 · 2:40 · graphic",
+        "fg": "rgb(78,150,113)",
+        "bg": "rgb(246,251,248)",
+        "ratio": 3.39,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(66,127,96)",
+        "large": false,
+        "selector": "#s14-tag",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s14.html",
+        "bbox": {
+          "x": 1535.171875,
+          "y": 64,
+          "width": 272.828125,
+          "height": 36
+        },
+        "time": 170,
+        "times": [
+          170
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      10,
+      50,
+      90,
+      130,
+      170
+    ],
+    "checked": 21,
+    "passed": 17
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 20,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"S01 · 0:00 · placeholder\" at 20 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "S01 · 0:00 · placeholder",
+        "selector": "#s01-tag",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s01.html",
+        "bbox": {
+          "x": 1497.41,
+          "y": 70,
+          "width": 298.59,
+          "height": 24
+        },
+        "time": 0,
+        "times": [
+          0,
+          0
+        ],
+        "fontPx": 20,
+        "floorPx": 28,
+        "seconds": 8.114,
+        "elements": [
+          {
+            "selector": "#s01-tag",
+            "text": "S01 · 0:00 · placeholder",
+            "fontPx": 20,
+            "time": 0,
+            "seconds": 8.114
+          },
+          {
+            "selector": "#s01-label",
+            "text": "TO FILM ON SATURDAY",
+            "fontPx": 22,
+            "time": 0,
+            "seconds": 8.114
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"S02 · 0:08 · placeholder\" at 20 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "S02 · 0:08 · placeholder",
+        "selector": "#s02-tag",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s02.html",
+        "bbox": {
+          "x": 1497.41,
+          "y": 70,
+          "width": 298.59,
+          "height": 24
+        },
+        "time": 8.114,
+        "times": [
+          8.114,
+          8.114
+        ],
+        "fontPx": 20,
+        "floorPx": 28,
+        "seconds": 12.02,
+        "elements": [
+          {
+            "selector": "#s02-tag",
+            "text": "S02 · 0:08 · placeholder",
+            "fontPx": 20,
+            "time": 8.114,
+            "seconds": 12.02
+          },
+          {
+            "selector": "#s02-label",
+            "text": "TO FILM ON SATURDAY",
+            "fontPx": 22,
+            "time": 8.114,
+            "seconds": 12.02
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 4 text elements stay under it for 0.5 s or more, the smallest \"S03 · 0:20 · graphic\" at 20 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "S03 · 0:20 · graphic",
+        "selector": "#s03-tag",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s03.html",
+        "bbox": {
+          "x": 1547.17,
+          "y": 70,
+          "width": 248.83,
+          "height": 24
+        },
+        "time": 20.134,
+        "times": [
+          20.134,
+          25.843,
+          25.843,
+          31.252
+        ],
+        "fontPx": 20,
+        "floorPx": 28,
+        "seconds": 15.025,
+        "elements": [
+          {
+            "selector": "#s03-tag",
+            "text": "S03 · 0:20 · graphic",
+            "fontPx": 20,
+            "time": 20.134,
+            "seconds": 15.025
+          },
+          {
+            "selector": "#s03-stat",
+            "text": "[stat: hours a day online, Singapore, with its source]",
+            "fontPx": 22,
+            "time": 31.252,
+            "seconds": 3.907
+          },
+          {
+            "selector": "span.k.help",
+            "text": "helped by being online",
+            "fontPx": 24,
+            "time": 25.843,
+            "seconds": 9.316
+          },
+          {
+            "selector": "span.k.hurt",
+            "text": "worn down by it",
+            "fontPx": 24,
+            "time": 25.843,
+            "seconds": 9.316
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.00 s (21.94–24.94 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 21.937,
+        "seconds": 3.005,
+        "floorSeconds": 3,
+        "until": 24.942
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.61 s (26.14–29.75 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 26.144,
+        "seconds": 3.606,
+        "floorSeconds": 3,
+        "until": 29.75
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"S04 · 0:35 · graphic\" renders at 20 px for 15.02 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "S04 · 0:35 · graphic",
+        "selector": "#s04-tag",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s04.html",
+        "bbox": {
+          "x": 1547.17,
+          "y": 70,
+          "width": 248.83,
+          "height": 24
+        },
+        "time": 35.159,
+        "times": [
+          35.159
+        ],
+        "fontPx": 20,
+        "floorPx": 28,
+        "seconds": 15.025,
+        "elements": [
+          {
+            "selector": "#s04-tag",
+            "text": "S04 · 0:35 · graphic",
+            "fontPx": 20,
+            "time": 35.159,
+            "seconds": 15.025
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 5.11 s (44.77–49.88 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 44.775,
+        "seconds": 5.108,
+        "floorSeconds": 3,
+        "until": 49.883
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"S05 · 0:50 · app + drawings\" renders at 20 px for 9.92 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "S05 · 0:50 · app + drawings",
+        "selector": "#s05-tag",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s05.html",
+        "bbox": {
+          "x": 1460.08,
+          "y": 70,
+          "width": 335.92,
+          "height": 24
+        },
+        "time": 50.184,
+        "times": [
+          50.184
+        ],
+        "fontPx": 20,
+        "floorPx": 28,
+        "seconds": 9.917,
+        "elements": [
+          {
+            "selector": "#s05-tag",
+            "text": "S05 · 0:50 · app + drawings",
+            "fontPx": 20,
+            "time": 50.184,
+            "seconds": 9.917
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"S06 · 1:00 · real app\" renders at 20 px for 12.02 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "S06 · 1:00 · real app",
+        "selector": "#s06-tag",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s06.html",
+        "bbox": {
+          "x": 1534.73,
+          "y": 70,
+          "width": 261.27,
+          "height": 24
+        },
+        "time": 60.1,
+        "times": [
+          60.1
+        ],
+        "fontPx": 20,
+        "floorPx": 28,
+        "seconds": 12.021,
+        "elements": [
+          {
+            "selector": "#s06-tag",
+            "text": "S06 · 1:00 · real app",
+            "fontPx": 20,
+            "time": 60.1,
+            "seconds": 12.021
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 3 text elements stay under it for 0.5 s or more, the smallest \"4x\" at 20 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "4x",
+        "selector": "#s07-c0-speed",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s07.html",
+        "bbox": {
+          "x": 1773.91,
+          "y": 116,
+          "width": 24.09,
+          "height": 24
+        },
+        "time": 72.12,
+        "times": [
+          72.12,
+          72.12,
+          72.12
+        ],
+        "fontPx": 20,
+        "floorPx": 28,
+        "seconds": 3.907,
+        "elements": [
+          {
+            "selector": "#s07-c0-speed",
+            "text": "4x",
+            "fontPx": 20,
+            "time": 72.12,
+            "seconds": 3.907
+          },
+          {
+            "selector": "#s07-tag",
+            "text": "S07 · 1:12 · real app",
+            "fontPx": 20,
+            "time": 72.12,
+            "seconds": 21.937
+          },
+          {
+            "selector": "#s07-value",
+            "text": "Private Peace · Independence",
+            "fontPx": 22,
+            "time": 72.12,
+            "seconds": 21.937
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"S08 · 1:34 · real app\" at 20 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "S08 · 1:34 · real app",
+        "selector": "#s08-tag",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s08.html",
+        "bbox": {
+          "x": 1534.73,
+          "y": 70,
+          "width": 261.27,
+          "height": 24
+        },
+        "time": 94.057,
+        "times": [
+          94.057,
+          94.057
+        ],
+        "fontPx": 20,
+        "floorPx": 28,
+        "seconds": 10.217,
+        "elements": [
+          {
+            "selector": "#s08-tag",
+            "text": "S08 · 1:34 · real app",
+            "fontPx": 20,
+            "time": 94.057,
+            "seconds": 10.217
+          },
+          {
+            "selector": "#s08-value",
+            "text": "Private Peace",
+            "fontPx": 22,
+            "time": 94.057,
+            "seconds": 10.217
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 4 text elements stay under it for 0.5 s or more, the smallest \"camera feed is a stand-in: no webcam ...\" at 19 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "camera feed is a stand-in: no webcam in the recording",
+        "selector": "#s09-note",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s09.html",
+        "bbox": {
+          "x": 124,
+          "y": 124,
+          "width": 606.27,
+          "height": 22
+        },
+        "time": 104.274,
+        "times": [
+          104.274,
+          104.274,
+          104.274,
+          104.274
+        ],
+        "fontPx": 19,
+        "floorPx": 28,
+        "seconds": 17.73,
+        "elements": [
+          {
+            "selector": "#s09-note",
+            "text": "camera feed is a stand-in: no webcam in the recording",
+            "fontPx": 19,
+            "time": 104.274,
+            "seconds": 17.73
+          },
+          {
+            "selector": "#s09-c0-speed",
+            "text": "4x",
+            "fontPx": 20,
+            "time": 104.274,
+            "seconds": 3.005
+          },
+          {
+            "selector": "#s09-tag",
+            "text": "S09 · 1:44 · real app",
+            "fontPx": 20,
+            "time": 104.274,
+            "seconds": 17.73
+          },
+          {
+            "selector": "#s09-value",
+            "text": "Making Memories · Private Peace",
+            "fontPx": 22,
+            "time": 104.274,
+            "seconds": 17.73
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 8 text elements stay under it for 0.5 s or more, the smallest \"mock-up: the photo card is not built yet\" at 19 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "mock-up: the photo card is not built yet",
+        "selector": "#s10-note",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s10.html",
+        "bbox": {
+          "x": 124,
+          "y": 124,
+          "width": 457.56,
+          "height": 22
+        },
+        "time": 122.003,
+        "times": [
+          122.003,
+          122.003,
+          122.003,
+          122.604,
+          122.604,
+          122.604,
+          122.604,
+          122.905
+        ],
+        "fontPx": 19,
+        "floorPx": 28,
+        "seconds": 12.021,
+        "elements": [
+          {
+            "selector": "#s10-note",
+            "text": "mock-up: the photo card is not built yet",
+            "fontPx": 19,
+            "time": 122.003,
+            "seconds": 12.021
+          },
+          {
+            "selector": "#s10-tag",
+            "text": "S10 · 2:02 · mock-up",
+            "fontPx": 20,
+            "time": 122.003,
+            "seconds": 12.021
+          },
+          {
+            "selector": "#s10-value",
+            "text": "Active Curation",
+            "fontPx": 22,
+            "time": 122.003,
+            "seconds": 12.021
+          },
+          {
+            "selector": "p.pmsg > small:nth-of-type(1)",
+            "text": "Print it for the pinboard, or let it go?",
+            "fontPx": 22,
+            "time": 122.604,
+            "seconds": 8.715
+          },
+          {
+            "selector": "div.ptop > b:nth-of-type(1)",
+            "text": "Sprig found this",
+            "fontPx": 24,
+            "time": 122.604,
+            "seconds": 8.715
+          },
+          {
+            "selector": "#s10-print",
+            "text": "Print it",
+            "fontPx": 25.13,
+            "time": 122.905,
+            "seconds": 8.414
+          },
+          {
+            "selector": "div.photo > span:nth-of-type(1)",
+            "text": "a match day photofrom her camera roll",
+            "fontPx": 26,
+            "time": 122.604,
+            "seconds": 8.715
+          },
+          {
+            "selector": "div.prow > div:nth-of-type(1)",
+            "text": "Let it go",
+            "fontPx": 26,
+            "time": 122.604,
+            "seconds": 8.715
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.31 s (127.11–130.42 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 127.112,
+        "seconds": 3.305,
+        "floorSeconds": 3,
+        "until": 130.417
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 3 text elements stay under it for 0.5 s or more, the smallest \"stand-in: his zoomies. Grab and throw...\" at 19 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "stand-in: his zoomies. Grab and throw is not built yet",
+        "selector": "#s11-note",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s11.html",
+        "bbox": {
+          "x": 124,
+          "y": 124,
+          "width": 617.72,
+          "height": 22
+        },
+        "time": 134.023,
+        "times": [
+          134.023,
+          134.023,
+          134.023
+        ],
+        "fontPx": 19,
+        "floorPx": 28,
+        "seconds": 8.114,
+        "elements": [
+          {
+            "selector": "#s11-note",
+            "text": "stand-in: his zoomies. Grab and throw is not built yet",
+            "fontPx": 19,
+            "time": 134.023,
+            "seconds": 8.114
+          },
+          {
+            "selector": "#s11-tag",
+            "text": "S11 · 2:14 · stand-in",
+            "fontPx": 20,
+            "time": 134.023,
+            "seconds": 8.114
+          },
+          {
+            "selector": "#s11-value",
+            "text": "Self-Acceptance",
+            "fontPx": 22,
+            "time": 134.023,
+            "seconds": 8.114
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"S12 · 2:22 · placeholder\" at 20 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "S12 · 2:22 · placeholder",
+        "selector": "#s12-tag",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s12.html",
+        "bbox": {
+          "x": 1497.41,
+          "y": 70,
+          "width": 298.59,
+          "height": 24
+        },
+        "time": 142.137,
+        "times": [
+          142.137,
+          142.137
+        ],
+        "fontPx": 20,
+        "floorPx": 28,
+        "seconds": 9.917,
+        "elements": [
+          {
+            "selector": "#s12-tag",
+            "text": "S12 · 2:22 · placeholder",
+            "fontPx": 20,
+            "time": 142.137,
+            "seconds": 9.917
+          },
+          {
+            "selector": "#s12-label",
+            "text": "TO FILM ON SATURDAY",
+            "fontPx": 22,
+            "time": 142.137,
+            "seconds": 9.917
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"S13 · 2:32 · placeholder\" at 20 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "S13 · 2:32 · placeholder",
+        "selector": "#s13-tag",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s13.html",
+        "bbox": {
+          "x": 1497.41,
+          "y": 70,
+          "width": 298.59,
+          "height": 24
+        },
+        "time": 152.053,
+        "times": [
+          152.053,
+          152.053
+        ],
+        "fontPx": 20,
+        "floorPx": 28,
+        "seconds": 8.114,
+        "elements": [
+          {
+            "selector": "#s13-tag",
+            "text": "S13 · 2:32 · placeholder",
+            "fontPx": 20,
+            "time": 152.053,
+            "seconds": 8.114
+          },
+          {
+            "selector": "#s13-label",
+            "text": "TO FILM ON SATURDAY",
+            "fontPx": 22,
+            "time": 152.053,
+            "seconds": 8.114
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"S14 · 2:40 · graphic\" renders at 20 px for 14.12 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "S14 · 2:40 · graphic",
+        "selector": "#s14-tag",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s14.html",
+        "bbox": {
+          "x": 1547.17,
+          "y": 70,
+          "width": 248.83,
+          "height": 24
+        },
+        "time": 160.167,
+        "times": [
+          160.167
+        ],
+        "fontPx": 20,
+        "floorPx": 28,
+        "seconds": 14.124,
+        "elements": [
+          {
+            "selector": "#s14-tag",
+            "text": "S14 · 2:40 · graphic",
+            "fontPx": 20,
+            "time": 160.167,
+            "seconds": 14.124
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.31 s (164.97–168.28 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 164.975,
+        "seconds": 3.305,
+        "floorSeconds": 3,
+        "until": 168.28
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"Dry run draft · voice by ElevenLabs · music b...\" renders at 22 px for 4.21 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Dry run draft · voice by ElevenLabs · music by Lyria",
+        "selector": "#s15-draft",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s15.html",
+        "bbox": {
+          "x": 615.63,
+          "y": 760,
+          "width": 688.75,
+          "height": 25
+        },
+        "time": 175.793,
+        "times": [
+          175.793
+        ],
+        "fontPx": 22,
+        "floorPx": 28,
+        "seconds": 4.207,
+        "elements": [
+          {
+            "selector": "#s15-draft",
+            "text": "Dry run draft · voice by ElevenLabs · music by Lyria",
+            "fontPx": 22,
+            "time": 175.793,
+            "seconds": 4.207
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.3009999999999877,
+    "samples": 599
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

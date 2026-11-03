@@ -1,0 +1,152 @@
+[
+  {
+    "text": "This",
+    "start": 0.08,
+    "end": 0.3,
+    "id": "w0"
+  },
+  {
+    "text": "is",
+    "start": 0.3,
+    "end": 0.45,
+    "id": "w1"
+  },
+  {
+    "text": "Ines.",
+    "start": 0.45,
+    "end": 1,
+    "id": "w2"
+  },
+  {
+    "text": "She",
+    "start": 1,
+    "end": 1.14,
+    "id": "w3"
+  },
+  {
+    "text": "plays",
+    "start": 1.14,
+    "end": 1.37,
+    "id": "w4"
+  },
+  {
+    "text": "football",
+    "start": 1.37,
+    "end": 1.72,
+    "id": "w5"
+  },
+  {
+    "text": "every",
+    "start": 1.77,
+    "end": 1.97,
+    "id": "w6"
+  },
+  {
+    "text": "week,",
+    "start": 1.97,
+    "end": 2.24,
+    "id": "w7"
+  },
+  {
+    "text": "keeps",
+    "start": 2.35,
+    "end": 2.49,
+    "id": "w8"
+  },
+  {
+    "text": "her",
+    "start": 2.49,
+    "end": 2.64,
+    "id": "w9"
+  },
+  {
+    "text": "friends",
+    "start": 2.64,
+    "end": 3.12,
+    "id": "w10"
+  },
+  {
+    "text": "close,",
+    "start": 3.12,
+    "end": 3.5,
+    "id": "w11"
+  },
+  {
+    "text": "and",
+    "start": 3.51,
+    "end": 3.54,
+    "id": "w12"
+  },
+  {
+    "text": "likes",
+    "start": 3.54,
+    "end": 3.76,
+    "id": "w13"
+  },
+  {
+    "text": "a",
+    "start": 3.76,
+    "end": 3.84,
+    "id": "w14"
+  },
+  {
+    "text": "quiet",
+    "start": 3.84,
+    "end": 4.18,
+    "id": "w15"
+  },
+  {
+    "text": "day",
+    "start": 4.26,
+    "end": 4.5,
+    "id": "w16"
+  },
+  {
+    "text": "alone.",
+    "start": 4.5,
+    "end": 5.38,
+    "id": "w17"
+  },
+  {
+    "text": "Those",
+    "start": 5.38,
+    "end": 5.58,
+    "id": "w18"
+  },
+  {
+    "text": "days",
+    "start": 5.67,
+    "end": 5.8,
+    "id": "w19"
+  },
+  {
+    "text": "are",
+    "start": 5.81,
+    "end": 5.89,
+    "id": "w20"
+  },
+  {
+    "text": "getting",
+    "start": 5.95,
+    "end": 6.23,
+    "id": "w21"
+  },
+  {
+    "text": "harder",
+    "start": 6.27,
+    "end": 6.54,
+    "id": "w22"
+  },
+  {
+    "text": "to",
+    "start": 6.56,
+    "end": 6.65,
+    "id": "w23"
+  },
+  {
+    "text": "find.",
+    "start": 6.65,
+    "end": 7.02,
+    "id": "w24"
+  }
+]

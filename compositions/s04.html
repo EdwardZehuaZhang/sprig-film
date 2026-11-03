@@ -1,0 +1,100 @@
+<template>
+  <style>
+
+  #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+  .shot-tag { position: absolute; right: 112px; top: 64px; font: 500 28px 'JetBrains Mono', monospace; color: var(--tag-ink, #2f6b4c);
+    background: var(--tag-bg, rgba(246,251,248,0.92)); padding: 6px 12px; border-radius: 8px; letter-spacing: 0.02em; }
+  .value-tag { position: absolute; left: 112px; top: 64px; font: 600 28px Nunito, sans-serif; color: #14201a;
+    background: #96d0b3; padding: 8px 16px; border-radius: 999px; }
+  .note-tag { position: absolute; left: 112px; top: 126px; font: 500 28px 'JetBrains Mono', monospace; color: #8a4b12;
+    background: rgba(255,242,224,0.95); padding: 6px 12px; border-radius: 8px; }
+  .full { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+
+  #root { --tag-ink:#96d0b3; --tag-bg:rgba(20,32,26,0.85); }
+
+  #root { background: #0e1512; }
+  .grid-bg { position: absolute; inset: 0; background-image: linear-gradient(rgba(150,208,179,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(150,208,179,0.06) 1px, transparent 1px); background-size: 60px 60px; }
+  .year { position: absolute; left: 160px; top: 150px; font: 600 40px 'JetBrains Mono', monospace; color: #96d0b3; letter-spacing: 0.18em; display: flex; }
+  .roll { display: inline-block; height: 48px; overflow: hidden; }
+  .col { display: flex; flex-direction: column; }
+  .col i { font-style: normal; height: 48px; line-height: 48px; }
+  .l56 { position: absolute; left: 160px; width: 840px; font: 800 50px/1.12 Nunito, sans-serif; color: #e3ece7; }
+  #s04-l0 { top: 260px; } #s04-l1 { top: 450px; } #s04-l2 { top: 640px; }
+  .w { display: inline-block; }
+  .panel { position: absolute; left: 1010px; top: 170px; width: 760px; height: 700px; }
+  .vig { position: absolute; inset: 0; opacity: 0; display: grid; place-items: center; }
+  .phone { position: relative; width: 380px; height: 680px; border-radius: 56px; border: 10px solid #2c3a33; background: #142019; overflow: hidden; }
+  .notch { position: absolute; left: 130px; top: 14px; width: 100px; height: 28px; border-radius: 14px; background: #2c3a33; }
+  .note { position: absolute; left: 18px; right: 18px; top: 70px; padding: 16px 18px; border-radius: 22px; background: rgba(233,242,237,0.94); display: grid; gap: 4px; }
+  .note b { font: 600 28px Inter, sans-serif; color: #58675f; } .note span { font: 600 26px/1.25 Inter, sans-serif; color: #14201a; }
+  .tiles { position: relative; width: 660px; height: 438px; }
+  .tile { position: absolute; width: 66px; height: 66px; border-radius: 10px; opacity: 0; }
+  .count { position: absolute; left: 50px; bottom: 60px; font: 600 34px 'JetBrains Mono', monospace; color: #96d0b3; }
+  .event { width: 560px; padding: 34px 36px; border-radius: 30px; background: #e9f2ed; display: grid; gap: 16px; }
+  .etitle { font: 800 44px Nunito, sans-serif; color: #14201a; } .etime { font: 500 26px Inter, sans-serif; color: #58675f; }
+  .eavatars { display: flex; gap: 10px; } .eavatars i { width: 50px; height: 50px; border-radius: 25px; background: #96d0b3; border: 3px solid #e9f2ed; margin-left: -14px; }
+  .eavatars i:first-child { margin-left: 0; }
+  .erow { display: flex; justify-content: space-between; align-items: center; font: 600 28px Inter, sans-serif; color: #14201a; }
+  .sw { position: relative; width: 84px; height: 46px; border-radius: 23px; background: #b9c4be; }
+  .knob { position: absolute; left: 4px; top: 4px; width: 38px; height: 38px; border-radius: 19px; background: #fff; }
+  .efoot { font: 600 24px 'JetBrains Mono', monospace; color: #8a4b12; }
+  .profile { display: grid; justify-items: center; gap: 14px; }
+  .avatar { position: relative; width: 220px; height: 220px; border-radius: 110px; background: #3d5c4b; display: grid; place-items: center; font: 800 96px Nunito, sans-serif; color: #e9f2ed; }
+  .dot { position: absolute; right: 14px; bottom: 14px; width: 46px; height: 46px; border-radius: 23px; background: #3ecf7a; border: 6px solid #0e1512; }
+  .pname { font: 800 48px Nunito, sans-serif; color: #e3ece7; } .pstatus { font: 600 30px 'JetBrains Mono', monospace; color: #96d0b3; }
+  .alert { position: absolute; left: 60px; right: 60px; bottom: 30px; padding: 22px 26px; border-radius: 22px; background: #f6dede; color: #7a1d1d; font: 700 28px/1.3 Inter, sans-serif; opacity: 0; }
+
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1920" data-height="1080">
+    <div class="grid-bg"></div>
+    <div id="s04-year" class="year">20<span class="roll"><span id="s04-tens" class="col"><i>2</i><i>3</i><i>4</i><i>5</i></span></span>6</div>
+    <div id="s04-l0" class="l56"><span class="w">It</span> <span class="w">knows</span> <span class="w">before</span> <span class="w">her</span> <span class="w">friends</span> <span class="w">do.</span></div>
+    <div id="s04-l1" class="l56"><span class="w">Every</span> <span class="w">photo</span> <span class="w">saved.</span> <span class="w">None</span> <span class="w">special.</span></div>
+    <div id="s04-l2" class="l56"><span class="w">Offline?</span> <span class="w">Her</span> <span class="w">friends</span> <span class="w">get</span> <span class="w">told.</span></div>
+    <div class="panel">
+      <div id="s04-v0" class="vig">
+        <div class="phone"><div class="notch"></div>
+          <div id="s04-n0" class="note"><b>Phone</b><span>We noticed you seem down today.</span></div>
+          <div id="s04-n1" class="note"><b>Phone</b><span>Mood score down 12% since Monday.</span></div>
+          <div id="s04-n2" class="note"><b>Phone</b><span>Mia hasn&#x27;t messaged in 9 days. Say hi?</span></div>
+          <div id="s04-n3" class="note"><b>Phone</b><span>A playlist for feeling low, just for you.</span></div>
+        </div>
+      </div>
+      <div id="s04-v1" class="vig">
+        <div class="tiles"><div class="tile" style="left:0px;top:0px;background:#2f4a3c"></div><div class="tile" style="left:74px;top:0px;background:#3d5c4b"></div><div class="tile" style="left:148px;top:0px;background:#56786a"></div><div class="tile" style="left:222px;top:0px;background:#8fb5a0"></div><div class="tile" style="left:296px;top:0px;background:#c9d6cf"></div><div class="tile" style="left:370px;top:0px;background:#4b5d55"></div><div class="tile" style="left:444px;top:0px;background:#2f4a3c"></div><div class="tile" style="left:518px;top:0px;background:#3d5c4b"></div><div class="tile" style="left:592px;top:0px;background:#56786a"></div><div class="tile" style="left:0px;top:74px;background:#c9d6cf"></div><div class="tile" style="left:74px;top:74px;background:#4b5d55"></div><div class="tile" style="left:148px;top:74px;background:#2f4a3c"></div><div class="tile" style="left:222px;top:74px;background:#3d5c4b"></div><div class="tile" style="left:296px;top:74px;background:#56786a"></div><div class="tile" style="left:370px;top:74px;background:#8fb5a0"></div><div class="tile" style="left:444px;top:74px;background:#c9d6cf"></div><div class="tile" style="left:518px;top:74px;background:#4b5d55"></div><div class="tile" style="left:592px;top:74px;background:#2f4a3c"></div><div class="tile" style="left:0px;top:148px;background:#56786a"></div><div class="tile" style="left:74px;top:148px;background:#8fb5a0"></div><div class="tile" style="left:148px;top:148px;background:#c9d6cf"></div><div class="tile" style="left:222px;top:148px;background:#4b5d55"></div><div class="tile" style="left:296px;top:148px;background:#2f4a3c"></div><div class="tile" style="left:370px;top:148px;background:#3d5c4b"></div><div class="tile" style="left:444px;top:148px;background:#56786a"></div><div class="tile" style="left:518px;top:148px;background:#8fb5a0"></div><div class="tile" style="left:592px;top:148px;background:#c9d6cf"></div><div class="tile" style="left:0px;top:222px;background:#2f4a3c"></div><div class="tile" style="left:74px;top:222px;background:#3d5c4b"></div><div class="tile" style="left:148px;top:222px;background:#56786a"></div><div class="tile" style="left:222px;top:222px;background:#8fb5a0"></div><div class="tile" style="left:296px;top:222px;background:#c9d6cf"></div><div class="tile" style="left:370px;top:222px;background:#4b5d55"></div><div class="tile" style="left:444px;top:222px;background:#2f4a3c"></div><div class="tile" style="left:518px;top:222px;background:#3d5c4b"></div><div class="tile" style="left:592px;top:222px;background:#56786a"></div><div class="tile" style="left:0px;top:296px;background:#c9d6cf"></div><div class="tile" style="left:74px;top:296px;background:#4b5d55"></div><div class="tile" style="left:148px;top:296px;background:#2f4a3c"></div><div class="tile" style="left:222px;top:296px;background:#3d5c4b"></div><div class="tile" style="left:296px;top:296px;background:#56786a"></div><div class="tile" style="left:370px;top:296px;background:#8fb5a0"></div><div class="tile" style="left:444px;top:296px;background:#c9d6cf"></div><div class="tile" style="left:518px;top:296px;background:#4b5d55"></div><div class="tile" style="left:592px;top:296px;background:#2f4a3c"></div><div class="tile" style="left:0px;top:370px;background:#56786a"></div><div class="tile" style="left:74px;top:370px;background:#8fb5a0"></div><div class="tile" style="left:148px;top:370px;background:#c9d6cf"></div><div class="tile" style="left:222px;top:370px;background:#4b5d55"></div><div class="tile" style="left:296px;top:370px;background:#2f4a3c"></div><div class="tile" style="left:370px;top:370px;background:#3d5c4b"></div><div class="tile" style="left:444px;top:370px;background:#56786a"></div><div class="tile" style="left:518px;top:370px;background:#8fb5a0"></div><div class="tile" style="left:592px;top:370px;background:#c9d6cf"></div></div>
+        <div class="count"><span id="s04-count">0</span> photos saved</div>
+      </div>
+      <div id="s04-v3" class="vig">
+        <div class="profile"><div class="avatar">I<span id="s04-dot" class="dot"></span></div>
+          <div class="pname">Ines</div><div id="s04-status" class="pstatus">Online</div></div>
+        <div id="s04-alert" class="alert">Are you OK? We've told 3 of your contacts.</div>
+      </div>
+    </div>
+    
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s04-year", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2 }, 0.3);
+    tl.fromTo("#s04-tens", { y: 0 }, { y: -144, duration: 1.4, ease: "power3.inOut" }, 0.7);
+    tl.fromTo("#s04-l0 .w", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, stagger: 0.067 }, 2.4);
+    tl.fromTo("#s04-v0", { opacity: 0, filter: "blur(8px)", scale: 1.04 }, { opacity: 1, filter: "blur(0px)", scale: 1, duration: 0.35, ease: "expo.out" }, 2.5);
+    tl.fromTo("#s04-l1 .w", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, stagger: 0.067 }, 6.6);
+    tl.to("#s04-l0", { opacity: 0.32, duration: 0.3 }, 6.6);
+    tl.to("#s04-v0", { opacity: 0, filter: "blur(8px)", duration: 0.18 }, 6.55);
+    tl.fromTo("#s04-v1", { opacity: 0, filter: "blur(8px)", scale: 1.04 }, { opacity: 1, filter: "blur(0px)", scale: 1, duration: 0.35, ease: "expo.out" }, 6.699999999999999);
+    tl.fromTo("#s04-l2 .w", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, stagger: 0.067 }, 10.8);
+    tl.to("#s04-l1", { opacity: 0.32, duration: 0.3 }, 10.8);
+    tl.to("#s04-v1", { opacity: 0, filter: "blur(8px)", duration: 0.18 }, 10.75);
+    tl.fromTo("#s04-v3", { opacity: 0, filter: "blur(8px)", scale: 1.04 }, { opacity: 1, filter: "blur(0px)", scale: 1, duration: 0.35, ease: "expo.out" }, 10.9);
+    tl.fromTo("#s04-n0", { y: -140, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "expo.out" }, 2.75);
+    tl.fromTo("#s04-n1", { y: -140, opacity: 0 }, { y: 148, opacity: 1, duration: 0.45, ease: "expo.out" }, 3.3499999999999996);
+    tl.fromTo("#s04-n2", { y: -140, opacity: 0 }, { y: 296, opacity: 1, duration: 0.45, ease: "expo.out" }, 3.8);
+    tl.fromTo("#s04-n3", { y: -140, opacity: 0 }, { y: 444, opacity: 1, duration: 0.45, ease: "expo.out" }, 4.15);
+    tl.to("#root .tile", { opacity: 1, duration: 0.12, stagger: { each: 0.03, from: "random" } }, 6.8);
+    const s04c = { v: 0 }; tl.to(s04c, { v: 1204388, duration: 1.9, ease: "power2.in", onUpdate: () => { document.getElementById("s04-count").textContent = Math.round(s04c.v).toLocaleString("en-US"); } }, 6.8);
+    tl.to("#s04-dot", { backgroundColor: "#8a948f", duration: 0.3 }, 11.8); tl.set("#s04-status", { textContent: "Away · 40 min" }, 11.8);
+    tl.to("#s04-dot", { backgroundColor: "#e0484f", duration: 0.3 }, 13.0); tl.set("#s04-status", { textContent: "Offline · 3 h", color: "#f08a8f" }, 13.0);
+    tl.fromTo("#s04-alert", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "expo.out" }, 13.8);
+    window.__timelines["s04"] = tl;
+  </script>
+</template>

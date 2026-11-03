@@ -1,0 +1,76 @@
+<template>
+  <style>
+  #root { position: absolute; inset: 0; }
+  .cap { position: absolute; left: 0; right: 0; bottom: 96px; text-align: center; }
+  .cap span { display: inline-block; max-width: 1500px; font: 600 40px/1.3 Inter, sans-serif; color: #ffffff;
+    background: rgba(16,24,20,0.72); padding: 10px 22px; border-radius: 12px; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1920" data-height="1080">
+    <div id="cap0" class="cap clip" data-start="8.4" data-duration="0.8"><span>This is Ines.</span></div>
+    <div id="cap1" class="cap clip" data-start="9.3" data-duration="4.0"><span>She plays football every week, keeps her friends close, and likes a quiet day alone.</span></div>
+    <div id="cap2" class="cap clip" data-start="13.6" data-duration="3.8"><span>Those days are getting harder to find.</span></div>
+    <div id="cap3" class="cap clip" data-start="20.4" data-duration="3.8"><span>I asked her what a good life looks like, and she gave me six answers.</span></div>
+    <div id="cap4" class="cap clip" data-start="24.6" data-duration="5.2"><span>Being online all the time quietly works against every one of them.</span></div>
+    <div id="cap5" class="cap clip" data-start="30.0" data-duration="2.8"><span>Even friends and memories: more likes, but fewer real ones.</span></div>
+    <div id="cap6" class="cap clip" data-start="33.1" data-duration="4.5"><span>In Singapore, people spend about two hours a day on social media. That&#x27;s a month of every year.</span></div>
+    <div id="cap7" class="cap clip" data-start="40.3" data-duration="1.9"><span>Now think about 2056.</span></div>
+    <div id="cap8" class="cap clip" data-start="42.4" data-duration="3.9"><span>Her phone knows she&#x27;s sad before her friends do.</span></div>
+    <div id="cap9" class="cap clip" data-start="46.6" data-duration="3.9"><span>It saves every photo she takes, so none of them feel special.</span></div>
+    <div id="cap10" class="cap clip" data-start="50.8" data-duration="4.8"><span>And if she goes offline for a few hours, it tells her friends something is wrong.</span></div>
+    <div id="cap11" class="cap clip" data-start="56.6" data-duration="5.4"><span>So I took the oldest thing on her bed, her toy dragon, and turned it into a pet for her laptop.</span></div>
+    <div id="cap12" class="cap clip" data-start="66.6" data-duration="1.8"><span>This is Sprig.</span></div>
+    <div id="cap13" class="cap clip" data-start="68.5" data-duration="4.7"><span>He lives on her laptop, and his job is to get her off it.</span></div>
+    <div id="cap14" class="cap clip" data-start="74.5" data-duration="5.0"><span>When she&#x27;s been working for a while, he pulls in a focus timer.</span></div>
+    <div id="cap15" class="cap clip" data-start="79.8" data-duration="4.5"><span>She can choose how long to focus, or tell him not now.</span></div>
+    <div id="cap16" class="cap clip" data-start="84.5" data-duration="4.3"><span>Then he takes the card away and leaves her alone.</span></div>
+    <div id="cap17" class="cap clip" data-start="89.4" data-duration="2.6"><span>When the time&#x27;s up, he brings the card back.</span></div>
+    <div id="cap18" class="cap clip" data-start="92.2" data-duration="4.2"><span>Time to stand up and look out of the window for a bit.</span></div>
+    <div id="cap19" class="cap clip" data-start="97.4" data-duration="2.6"><span>Her best friend Mia has a Sprig too.</span></div>
+    <div id="cap20" class="cap clip" data-start="100.1" data-duration="4.7"><span>When Mia sends a photo, Sprig carries it in.</span></div>
+    <div id="cap21" class="cap clip" data-start="105.4" data-duration="7.2"><span>Then he fetches the camera, so Ines can send one back.</span></div>
+    <div id="cap22" class="cap clip" data-start="113.4" data-duration="3.6"><span>Every so often, he digs out an old photo of her friends.</span></div>
+    <div id="cap23" class="cap clip" data-start="117.2" data-duration="5.0"><span>And asks if she wants to send it to them and check in.</span></div>
+    <div id="cap24" class="cap clip" data-start="123.4" data-duration="3.8"><span>If he gets in her way, she can pick him up and throw him.</span></div>
+    <div id="cap25" class="cap clip" data-start="127.4" data-duration="4.3"><span>Or carry him somewhere else. He doesn&#x27;t mind, though.</span></div>
+    <div id="cap26" class="cap clip" data-start="132.4" data-duration="4.0"><span>On Saturday morning, he walks off her screen.</span></div>
+    <div id="cap27" class="cap clip" data-start="136.6" data-duration="4.8"><span>That&#x27;s his way of telling her to close the laptop and go out.</span></div>
+    <div id="cap28" class="cap clip" data-start="150.3" data-duration="1.3"><span>So, does it work?</span></div>
+    <div id="cap29" class="cap clip" data-start="151.7" data-duration="2.3"><span>Being online all the time worked against all six of her values.</span></div>
+    <div id="cap30" class="cap clip" data-start="154.1" data-duration="2.1"><span>Sprig helps all six.</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cap0 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 8.4);
+    tl.fromTo("#cap1 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 9.3);
+    tl.fromTo("#cap2 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 13.6);
+    tl.fromTo("#cap3 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 20.4);
+    tl.fromTo("#cap4 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 24.6);
+    tl.fromTo("#cap5 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 30.0);
+    tl.fromTo("#cap6 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 33.1);
+    tl.fromTo("#cap7 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 40.3);
+    tl.fromTo("#cap8 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 42.4);
+    tl.fromTo("#cap9 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 46.6);
+    tl.fromTo("#cap10 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 50.8);
+    tl.fromTo("#cap11 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 56.6);
+    tl.fromTo("#cap12 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 66.6);
+    tl.fromTo("#cap13 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 68.5);
+    tl.fromTo("#cap14 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 74.5);
+    tl.fromTo("#cap15 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 79.8);
+    tl.fromTo("#cap16 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 84.5);
+    tl.fromTo("#cap17 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 89.4);
+    tl.fromTo("#cap18 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 92.2);
+    tl.fromTo("#cap19 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 97.4);
+    tl.fromTo("#cap20 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 100.1);
+    tl.fromTo("#cap21 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 105.4);
+    tl.fromTo("#cap22 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 113.4);
+    tl.fromTo("#cap23 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 117.2);
+    tl.fromTo("#cap24 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 123.4);
+    tl.fromTo("#cap25 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 127.4);
+    tl.fromTo("#cap26 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 132.4);
+    tl.fromTo("#cap27 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 136.6);
+    tl.fromTo("#cap28 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 150.3);
+    tl.fromTo("#cap29 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 151.7);
+    tl.fromTo("#cap30 span", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 154.1);
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

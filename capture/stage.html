@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Sprig recording rig</title>
+<script type="importmap">{ "imports": { "three": "file:///Users/edward/Github/EdwardZehuaZhang/sprig-desktop-pet/node_modules/three/build/three.module.js", "three/addons/": "file:///Users/edward/Github/EdwardZehuaZhang/sprig-desktop-pet/node_modules/three/examples/jsm/" } }</script>
+<style>
+  html, body { margin: 0; width: 100vw; height: 100vh; overflow: hidden; font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; }
+  #wall { position: absolute; inset: 0; background: linear-gradient(160deg, #e9e6e1 0%, #dcd8d1 60%, #d2cdc5 100%); }
+  #menubar { position: absolute; left: 0; right: 0; top: 0; height: 30px; background: rgba(246,244,240,0.86); backdrop-filter: blur(20px);
+    display: flex; align-items: center; gap: 22px; padding: 0 18px; font-size: 14px; color: #222; box-sizing: border-box; border-bottom: 1px solid rgba(0,0,0,0.06); z-index: 5; }
+  #menubar b { font-weight: 700; }
+  #menubar .right { margin-left: auto; display: flex; gap: 18px; align-items: center; }
+  #menubar img { height: 18px; }
+  #timer { font-variant-numeric: tabular-nums; min-width: 40px; }
+  #doc { position: absolute; left: 330px; top: 110px; width: 1040px; height: 760px; background: #fff; border-radius: 12px;
+    box-shadow: 0 22px 60px rgba(40,30,20,0.22), 0 0 0 1px rgba(0,0,0,0.08); overflow: hidden; z-index: 2; }
+  #doc .bar { height: 46px; background: #f3f1ee; border-bottom: 1px solid #e3e0db; display: flex; align-items: center; padding: 0 16px; gap: 8px; }
+  #doc .dot { width: 12px; height: 12px; border-radius: 6px; background: #d9d5cf; }
+  #doc .title { margin-left: 18px; font-size: 14px; color: #555; }
+  #doc .page { padding: 56px 120px; color: #2a2a2a; font-family: Georgia, serif; font-size: 19px; line-height: 1.75; }
+  #doc h1 { font-size: 30px; margin: 0 0 22px; font-family: Georgia, serif; }
+  #doc .caret { display: inline-block; width: 2px; height: 22px; background: #2a6be0; vertical-align: -4px; }
+  .card { position: absolute; width: 280px; height: 330px; border: 0; background: transparent; z-index: 3; }
+  canvas { position: absolute; inset: 0; width: 100vw; height: 100vh; }
+  #ground { z-index: 4; } #model { z-index: 6; }
+  #cursor { position: absolute; left: 0; top: 0; width: 26px; height: 32px; z-index: 9; transition: transform 0.9s cubic-bezier(.4,.0,.2,1); }
+  .big-doc #doc, .big-doc #menubar, .big-doc #cursor { display: none; }
+</style>
+</head>
+<body>
+  <div id="wall"></div>
+  <div id="menubar"><b>Pages</b><span>File</span><span>Edit</span><span>Insert</span><span>Format</span><span>View</span>
+    <div class="right"><span id="timer"></span><img src="file:///Users/edward/Github/EdwardZehuaZhang/sprig-desktop-pet/assets/frames/sprig-s.png" /><span>Thu 9:41</span></div></div>
+  <div id="doc"><div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="title">essay_final_v3</span></div>
+    <div class="page"><h1>Signs of a thriving life</h1>
+      <p>When I asked Ines what a good life looks like, she didn't talk about her phone. She talked about Saturday football, the ticket stubs pinned above her desk, and a quiet afternoon with nobody needing anything from her.</p>
+      <p>Most of what she does online helps her keep up with people. Some of it quietly takes the afternoon away<span class="caret" id="caret"></span></p></div></div>
+  <canvas id="ground"></canvas>
+  <canvas id="model"></canvas>
+  <svg id="cursor" viewBox="0 0 26 32"><path d="M2 2 L2 26 L8 20 L12 30 L16 28 L12 18 L20 18 Z" fill="#111" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>
+  <script src="rig.js"></script>
+  <script type="module" src="file:///Users/edward/Github/EdwardZehuaZhang/sprig-desktop-pet/renderer/sprig.js"></script>
+</body>
+</html>

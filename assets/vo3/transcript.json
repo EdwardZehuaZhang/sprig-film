@@ -1,0 +1,218 @@
+[
+  {
+    "text": "This",
+    "start": 0.11,
+    "end": 0.23,
+    "id": "w0"
+  },
+  {
+    "text": "idea",
+    "start": 0.23,
+    "end": 0.46,
+    "id": "w1"
+  },
+  {
+    "text": "is",
+    "start": 0.46,
+    "end": 0.57,
+    "id": "w2"
+  },
+  {
+    "text": "meant",
+    "start": 0.57,
+    "end": 0.86,
+    "id": "w3"
+  },
+  {
+    "text": "to",
+    "start": 0.86,
+    "end": 0.97,
+    "id": "w4"
+  },
+  {
+    "text": "be",
+    "start": 0.97,
+    "end": 1.08,
+    "id": "w5"
+  },
+  {
+    "text": "argued",
+    "start": 1.08,
+    "end": 1.43,
+    "id": "w6"
+  },
+  {
+    "text": "with.",
+    "start": 1.43,
+    "end": 1.85,
+    "id": "w7"
+  },
+  {
+    "text": "It",
+    "start": 1.85,
+    "end": 1.99,
+    "id": "w8"
+  },
+  {
+    "text": "could",
+    "start": 1.99,
+    "end": 2.27,
+    "id": "w9"
+  },
+  {
+    "text": "happen",
+    "start": 2.3,
+    "end": 2.63,
+    "id": "w10"
+  },
+  {
+    "text": "soon",
+    "start": 2.63,
+    "end": 2.88,
+    "id": "w11"
+  },
+  {
+    "text": "because",
+    "start": 2.88,
+    "end": 3.09,
+    "id": "w12"
+  },
+  {
+    "text": "our",
+    "start": 3.15,
+    "end": 3.24,
+    "id": "w13"
+  },
+  {
+    "text": "laptops",
+    "start": 3.24,
+    "end": 3.41,
+    "id": "w14"
+  },
+  {
+    "text": "already",
+    "start": 3.86,
+    "end": 4.04,
+    "id": "w15"
+  },
+  {
+    "text": "track",
+    "start": 4.04,
+    "end": 4.26,
+    "id": "w16"
+  },
+  {
+    "text": "how",
+    "start": 4.32,
+    "end": 4.44,
+    "id": "w17"
+  },
+  {
+    "text": "we",
+    "start": 4.44,
+    "end": 4.56,
+    "id": "w18"
+  },
+  {
+    "text": "work.",
+    "start": 4.56,
+    "end": 5.18,
+    "id": "w19"
+  },
+  {
+    "text": "And",
+    "start": 5.29,
+    "end": 5.36,
+    "id": "w20"
+  },
+  {
+    "text": "it",
+    "start": 5.36,
+    "end": 5.48,
+    "id": "w21"
+  },
+  {
+    "text": "asks",
+    "start": 5.48,
+    "end": 5.72,
+    "id": "w22"
+  },
+  {
+    "text": "if",
+    "start": 5.72,
+    "end": 5.79,
+    "id": "w23"
+  },
+  {
+    "text": "being",
+    "start": 5.86,
+    "end": 6.13,
+    "id": "w24"
+  },
+  {
+    "text": "online",
+    "start": 6.14,
+    "end": 6.5,
+    "id": "w25"
+  },
+  {
+    "text": "all",
+    "start": 6.5,
+    "end": 6.68,
+    "id": "w26"
+  },
+  {
+    "text": "the",
+    "start": 6.68,
+    "end": 6.71,
+    "id": "w27"
+  },
+  {
+    "text": "time",
+    "start": 6.71,
+    "end": 7.16,
+    "id": "w28"
+  },
+  {
+    "text": "is",
+    "start": 7.16,
+    "end": 7.21,
+    "id": "w29"
+  },
+  {
+    "text": "really",
+    "start": 7.26,
+    "end": 7.56,
+    "id": "w30"
+  },
+  {
+    "text": "a",
+    "start": 7.62,
+    "end": 7.68,
+    "id": "w31"
+  },
+  {
+    "text": "good",
+    "start": 7.68,
+    "end": 7.93,
+    "id": "w32"
+  },
+  {
+    "text": "life.",
+    "start": 7.93,
+    "end": 9.62,
+    "id": "w33"
+  },
+  {
+    "text": "Thank",
+    "start": 9.73,
+    "end": 9.93,
+    "id": "w34"
+  },
+  {
+    "text": "you.",
+    "start": 9.93,
+    "end": 10.12,
+    "id": "w35"
+  }
+]

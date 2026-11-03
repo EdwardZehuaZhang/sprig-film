@@ -1,0 +1,1084 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 8,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_audio_track",
+        "severity": "warning",
+        "message": "Multiple audible <audio>/<video> elements on track 3 overlap (assets/vo3/s08.mp3 at 89.4-97.64s, assets/vo3/s09.mp3 at 97.4-105.4s). This causes layered audio playback.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use non-overlapping time windows or different track indices."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"s02-v1\"> has data-start=\"6.0\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#s02-v1",
+        "dataAttributes": {},
+        "sourceFile": "/Users/edward/Github/EdwardZehuaZhang/sprig-film/compositions/s02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"6.0\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#s03-c2 span\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#s03-c2 span",
+        "dataAttributes": {},
+        "sourceFile": "/Users/edward/Github/EdwardZehuaZhang/sprig-film/compositions/s03.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 3.84s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#s03-c4 span\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#s03-c4 span",
+        "dataAttributes": {},
+        "sourceFile": "/Users/edward/Github/EdwardZehuaZhang/sprig-film/compositions/s03.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 4.08s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"s05-big\"> has data-start=\"7.90\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#s05-big",
+        "dataAttributes": {},
+        "sourceFile": "/Users/edward/Github/EdwardZehuaZhang/sprig-film/compositions/s05.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"7.90\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"s07-c1\"> has data-start=\"4\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#s07-c1",
+        "dataAttributes": {},
+        "sourceFile": "/Users/edward/Github/EdwardZehuaZhang/sprig-film/compositions/s07.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"4\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"s09-c1\"> has data-start=\"8.1\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#s09-c1",
+        "dataAttributes": {},
+        "sourceFile": "/Users/edward/Github/EdwardZehuaZhang/sprig-film/compositions/s09.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"8.1\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"s12-v1\"> has data-start=\"4.6\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#s12-v1",
+        "dataAttributes": {},
+        "sourceFile": "/Users/edward/Github/EdwardZehuaZhang/sprig-film/compositions/s12.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"4.6\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      }
+    ],
+    "filesScanned": 18
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 12,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 9.861,
+        "selector": "#s02-w0",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -29.38,
+          "top": -18.18,
+          "right": 1949.38,
+          "bottom": 1094.87,
+          "width": 1978.75,
+          "height": 1113.05
+        },
+        "containerSelector": "#s02 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 29.38,
+          "right": 29.38,
+          "top": 18.18,
+          "bottom": 14.87
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s02.html",
+        "bbox": {
+          "x": -29.38,
+          "y": -18.18,
+          "width": 1978.75,
+          "height": 1113.05
+        },
+        "firstSeen": 9.861,
+        "lastSeen": 9.861,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.861
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 44.118,
+        "selector": "#s04-n1 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 1246,
+          "top": 462,
+          "right": 1530.61,
+          "bottom": 525.5,
+          "width": 284.61,
+          "height": 63.5
+        },
+        "containerSelector": "#s04-n2 > b:nth-of-type(1)",
+        "text": "Mood score down 12% since Monday.",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s04.html",
+        "bbox": {
+          "x": 1246,
+          "y": 462,
+          "width": 284.61,
+          "height": 63.5
+        },
+        "firstSeen": 44.118,
+        "lastSeen": 44.118,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          44.118
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 49.306,
+        "selector": "#s04-tens",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 222.58,
+          "top": 6,
+          "right": 253.88,
+          "bottom": 198,
+          "width": 31.3,
+          "height": 192
+        },
+        "containerSelector": "span.roll",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 222.58,
+          "top": 150,
+          "right": 253.88,
+          "bottom": 198,
+          "width": 31.3,
+          "height": 48
+        },
+        "overflow": {
+          "top": 144
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s04.html",
+        "bbox": {
+          "x": 222.58,
+          "y": 6,
+          "width": 31.3,
+          "height": 192
+        },
+        "firstSeen": 49.306,
+        "lastSeen": 49.306,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          49.306
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 69.028,
+        "selector": "#s06-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -2.4,
+          "top": -1.19,
+          "right": 1922.4,
+          "bottom": 1081.51,
+          "width": 1924.8,
+          "height": 1082.7
+        },
+        "containerSelector": "#s06 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 2.4,
+          "right": 2.4
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s06.html",
+        "bbox": {
+          "x": -2.4,
+          "y": -1.19,
+          "width": 1924.8,
+          "height": 1082.7
+        },
+        "firstSeen": 69.028,
+        "lastSeen": 69.028,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          69.028
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 69.028,
+        "selector": "div.deck",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 98.76,
+          "top": 881.01,
+          "right": 1821.24,
+          "bottom": 1130.95,
+          "width": 1722.48,
+          "height": 249.93
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 50.95
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s06.html",
+        "bbox": {
+          "x": 98.76,
+          "y": 881.01,
+          "width": 1722.48,
+          "height": 249.93
+        },
+        "firstSeen": 69.028,
+        "lastSeen": 69.028,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          69.028
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 88.75,
+        "selector": "#s07-c1-wrap",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -1728,
+          "top": -747,
+          "right": 1920,
+          "bottom": 1305,
+          "width": 3648,
+          "height": 2052
+        },
+        "containerSelector": "#s07 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 1728,
+          "top": 747,
+          "bottom": 225
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s07.html",
+        "bbox": {
+          "x": -1728,
+          "y": -747,
+          "width": 3648,
+          "height": 2052
+        },
+        "firstSeen": 88.75,
+        "lastSeen": 88.75,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          88.75
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 88.75,
+        "selector": "#s07-c1-wrap",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": -1728,
+          "top": -747,
+          "right": 1920,
+          "bottom": 1305,
+          "width": 3648,
+          "height": 2052
+        },
+        "containerSelector": "#s07 > div:nth-of-type(1)",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s07.html",
+        "bbox": {
+          "x": -1728,
+          "y": -747,
+          "width": 3648,
+          "height": 2052
+        },
+        "firstSeen": 88.75,
+        "lastSeen": 88.75,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          88.75
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 108.472,
+        "selector": "#s09-c0-wrap",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -1728,
+          "top": -747,
+          "right": 1920,
+          "bottom": 1305,
+          "width": 3648,
+          "height": 2052
+        },
+        "containerSelector": "#s09 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 1728,
+          "top": 747,
+          "bottom": 225
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s09.html",
+        "bbox": {
+          "x": -1728,
+          "y": -747,
+          "width": 3648,
+          "height": 2052
+        },
+        "firstSeen": 108.472,
+        "lastSeen": 108.472,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          108.472
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 108.472,
+        "selector": "#s09-c1-wrap",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -1728,
+          "top": -747,
+          "right": 1920,
+          "bottom": 1305,
+          "width": 3648,
+          "height": 2052
+        },
+        "containerSelector": "#s09 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 1728,
+          "top": 747,
+          "bottom": 225
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s09.html",
+        "bbox": {
+          "x": -1728,
+          "y": -747,
+          "width": 3648,
+          "height": 2052
+        },
+        "firstSeen": 108.472,
+        "lastSeen": 108.472,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          108.472
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 108.472,
+        "selector": "#s09-c0-wrap",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": -1728,
+          "top": -747,
+          "right": 1920,
+          "bottom": 1305,
+          "width": 3648,
+          "height": 2052
+        },
+        "containerSelector": "#s09 > div:nth-of-type(1)",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s09.html",
+        "bbox": {
+          "x": -1728,
+          "y": -747,
+          "width": 3648,
+          "height": 2052
+        },
+        "firstSeen": 108.472,
+        "lastSeen": 108.472,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          108.472
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 108.472,
+        "selector": "#s09-c1-wrap",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": -1728,
+          "top": -747,
+          "right": 1920,
+          "bottom": 1305,
+          "width": 3648,
+          "height": 2052
+        },
+        "containerSelector": "#s09 > div:nth-of-type(1)",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s09.html",
+        "bbox": {
+          "x": -1728,
+          "y": -747,
+          "width": 3648,
+          "height": 2052
+        },
+        "firstSeen": 108.472,
+        "lastSeen": 108.472,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          108.472
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 128.194,
+        "selector": "#s11-c0-wrap",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -480,
+          "top": -140,
+          "right": 1920,
+          "bottom": 1210,
+          "width": 2400,
+          "height": 1350
+        },
+        "containerSelector": "#s11 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "left": 480,
+          "top": 140,
+          "bottom": 130
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s11.html",
+        "bbox": {
+          "x": -480,
+          "y": -140,
+          "width": 2400,
+          "height": 1350
+        },
+        "firstSeen": 128.194,
+        "lastSeen": 128.194,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          128.194
+        ]
+      }
+    ],
+    "duration": 177.5,
+    "samples": [
+      9.861,
+      29.583,
+      49.306,
+      69.028,
+      88.75,
+      108.472,
+      128.194,
+      147.917,
+      167.639
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 12,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      9.861,
+      49.306,
+      88.75,
+      128.194,
+      167.639
+    ],
+    "checked": 34,
+    "passed": 34
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 9,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 7 text elements stay under it for 0.5 s or more, the smallest \"Digital 2025: Singapore, We Are Socia...\" at 20 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Digital 2025: Singapore, We Are Social & Meltwater; DataReportal (Kepios), Feb 2025",
+        "selector": "div.src",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s03.html",
+        "bbox": {
+          "x": 1190,
+          "y": 802.19,
+          "width": 505.73,
+          "height": 51
+        },
+        "time": 36.745,
+        "times": [
+          25.78,
+          26.077,
+          26.669,
+          26.966,
+          29.04,
+          30.225,
+          36.745
+        ],
+        "fontPx": 20,
+        "floorPx": 28,
+        "seconds": 3.259,
+        "elements": [
+          {
+            "selector": "div.src",
+            "text": "Digital 2025: Singapore, We Are Social & Meltwater; DataReportal (Kepios), Feb 2025",
+            "fontPx": 20,
+            "time": 36.745,
+            "seconds": 3.259
+          },
+          {
+            "selector": "#s03-c5 > span:nth-of-type(1)",
+            "text": "Active Curation",
+            "fontPx": 22.5,
+            "time": 26.966,
+            "seconds": 13.038
+          },
+          {
+            "selector": "#s03-c0 > span:nth-of-type(1)",
+            "text": "Independence",
+            "fontPx": 24.56,
+            "time": 25.78,
+            "seconds": 14.224
+          },
+          {
+            "selector": "#s03-c1 > span:nth-of-type(1)",
+            "text": "Self-Acceptance",
+            "fontPx": 26.32,
+            "time": 26.077,
+            "seconds": 13.927
+          },
+          {
+            "selector": "#s03-c3 > span:nth-of-type(1)",
+            "text": "Private Peace",
+            "fontPx": 26.32,
+            "time": 26.669,
+            "seconds": 13.335
+          },
+          {
+            "selector": "#s03-c4 > span:nth-of-type(1)",
+            "text": "Authentic Relations",
+            "fontPx": 26.32,
+            "time": 29.04,
+            "seconds": 10.964
+          },
+          {
+            "selector": "#s03-c2 > span:nth-of-type(1)",
+            "text": "Making Memories",
+            "fontPx": 26.32,
+            "time": 30.225,
+            "seconds": 9.779
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"4\" (1 word) is on screen 0.09 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "4",
+        "selector": "#s04-tens > i:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s04.html",
+        "bbox": {
+          "x": 222.58,
+          "y": 151.25,
+          "width": 31.30000000000001,
+          "height": 46
+        },
+        "time": 41.449,
+        "words": 1,
+        "seconds": 0.093,
+        "floorSeconds": 0.4
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 4 text elements stay under it for 0.5 s or more, the smallest \"We noticed you seem down today.\" at 26 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "We noticed you seem down today.",
+        "selector": "#s04-n0 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s04.html",
+        "bbox": {
+          "x": 1246,
+          "y": 313.11,
+          "width": 269.73,
+          "height": 63.5
+        },
+        "time": 43.264,
+        "times": [
+          43.264,
+          43.856,
+          44.153,
+          44.449
+        ],
+        "fontPx": 26,
+        "floorPx": 28,
+        "seconds": 2.074,
+        "elements": [
+          {
+            "selector": "#s04-n0 > span:nth-of-type(1)",
+            "text": "We noticed you seem down today.",
+            "fontPx": 26,
+            "time": 43.264,
+            "seconds": 2.074
+          },
+          {
+            "selector": "#s04-n1 > span:nth-of-type(1)",
+            "text": "Mood score down 12% since Monday.",
+            "fontPx": 26,
+            "time": 43.856,
+            "seconds": 1.482
+          },
+          {
+            "selector": "#s04-n2 > span:nth-of-type(1)",
+            "text": "Mia hasn't messaged in 9 days. Say hi?",
+            "fontPx": 26,
+            "time": 44.153,
+            "seconds": 1.185
+          },
+          {
+            "selector": "#s04-n3 > span:nth-of-type(1)",
+            "text": "A playlist for feeling low, just for you.",
+            "fontPx": 26,
+            "time": 44.449,
+            "seconds": 0.889
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Mood score down 12% since Monday.\" (6 words) is on screen 1.52 s (±0.01 s), under its 1.72 s floor: hold it about 0.5 s + 0.3 s a word (2.30 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Mood score down 12% since Monday.",
+        "selector": "#s04-n1 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s04.html",
+        "bbox": {
+          "x": 1246,
+          "y": 460.17,
+          "width": 284.6100000000001,
+          "height": 63.50000000000006
+        },
+        "time": 43.616,
+        "words": 6,
+        "seconds": 1.519,
+        "floorSeconds": 1.725
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Mia hasn't messaged in 9 days. Say hi?\" (9 words) is on screen 1.06 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Mia hasn't messaged in 9 days. Say hi?",
+        "selector": "#s04-n2 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s04.html",
+        "bbox": {
+          "x": 1246,
+          "y": 554.96,
+          "width": 267.29999999999995,
+          "height": 63.5
+        },
+        "time": 44.079,
+        "words": 9,
+        "seconds": 1.056,
+        "floorSeconds": 2.4
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"A playlist for feeling low, just for you.\" (8 words) is on screen 0.72 s (±0.01 s), under its 2.17 s floor: hold it about 0.5 s + 0.3 s a word (2.90 s here) before it leaves or changes; see references/motion.md.",
+        "text": "A playlist for feeling low, just for you.",
+        "selector": "#s04-n3 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s04.html",
+        "bbox": {
+          "x": 1246,
+          "y": 594.52,
+          "width": 250.19000000000005,
+          "height": 63.5
+        },
+        "time": 44.412,
+        "words": 8,
+        "seconds": 0.723,
+        "floorSeconds": 2.175
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 10 text elements stay under it for 0.5 s or more, the smallest \"Football\" at 26 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Football",
+        "selector": "#s05-o0 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s05.html",
+        "bbox": {
+          "x": 249.45,
+          "y": 403.96,
+          "width": 101.1,
+          "height": 30
+        },
+        "time": 56.302,
+        "times": [
+          56.302,
+          56.302,
+          56.302,
+          56.302,
+          56.598,
+          56.598,
+          56.598,
+          56.598,
+          56.895,
+          56.895
+        ],
+        "fontPx": 26,
+        "floorPx": 28,
+        "seconds": 1.185,
+        "elements": [
+          {
+            "selector": "#s05-o0 > span:nth-of-type(1)",
+            "text": "Football",
+            "fontPx": 26,
+            "time": 56.302,
+            "seconds": 1.185
+          },
+          {
+            "selector": "#s05-o1 > span:nth-of-type(1)",
+            "text": "comfort",
+            "fontPx": 26,
+            "time": 56.302,
+            "seconds": 1.481
+          },
+          {
+            "selector": "#s05-o2 > span:nth-of-type(1)",
+            "text": "memories",
+            "fontPx": 26,
+            "time": 56.302,
+            "seconds": 1.185
+          },
+          {
+            "selector": "#s05-o3 > span:nth-of-type(1)",
+            "text": "Football",
+            "fontPx": 26,
+            "time": 56.302,
+            "seconds": 1.185
+          },
+          {
+            "selector": "#s05-o4 > span:nth-of-type(1)",
+            "text": "on the go",
+            "fontPx": 26,
+            "time": 56.598,
+            "seconds": 0.889
+          },
+          {
+            "selector": "#s05-o5 > span:nth-of-type(1)",
+            "text": "tie my hair up",
+            "fontPx": 26,
+            "time": 56.598,
+            "seconds": 0.889
+          },
+          {
+            "selector": "#s05-o6 > span:nth-of-type(1)",
+            "text": "my work",
+            "fontPx": 26,
+            "time": 56.598,
+            "seconds": 0.889
+          },
+          {
+            "selector": "#s05-o7 > span:nth-of-type(1)",
+            "text": "stay hydrated",
+            "fontPx": 26,
+            "time": 56.598,
+            "seconds": 0.889
+          },
+          {
+            "selector": "#s05-o8 > span:nth-of-type(1)",
+            "text": "favourite book",
+            "fontPx": 26,
+            "time": 56.895,
+            "seconds": 0.592
+          },
+          {
+            "selector": "#s05-o9 > span:nth-of-type(1)",
+            "text": "hygiene",
+            "fontPx": 26,
+            "time": 56.895,
+            "seconds": 0.592
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"tie my hair up\" (4 words) is on screen 1.00 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "tie my hair up",
+        "selector": "#s05-o5 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s05.html",
+        "bbox": {
+          "x": 215.47,
+          "y": 825.07,
+          "width": 169.04999999999998,
+          "height": 30
+        },
+        "time": 56.45,
+        "words": 4,
+        "seconds": 1,
+        "floorSeconds": 1.275
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 5.93 s (166.83–172.76 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 166.832,
+        "seconds": 5.927,
+        "floorSeconds": 3,
+        "until": 172.759
+      }
+    ],
+    "enabled": true,
+    "step": 0.2960000000000065,
+    "samples": 599
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

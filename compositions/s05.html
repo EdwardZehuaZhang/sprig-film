@@ -1,0 +1,171 @@
+<template>
+  <style>
+
+  #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+  .shot-tag { position: absolute; right: 112px; top: 64px; font: 500 28px 'JetBrains Mono', monospace; color: var(--tag-ink, #2f6b4c);
+    background: var(--tag-bg, rgba(246,251,248,0.92)); padding: 6px 12px; border-radius: 8px; letter-spacing: 0.02em; }
+  .value-tag { position: absolute; left: 112px; top: 64px; font: 600 28px Nunito, sans-serif; color: #14201a;
+    background: #96d0b3; padding: 8px 16px; border-radius: 999px; }
+  .note-tag { position: absolute; left: 112px; top: 126px; font: 500 28px 'JetBrains Mono', monospace; color: #8a4b12;
+    background: rgba(255,242,224,0.95); padding: 6px 12px; border-radius: 8px; }
+  .full { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+
+  #root {  }
+
+  #root { background: #ece6dc; }
+  .wallcam { position: absolute; inset: 0; }
+  .ocard { position: absolute; width: 300px; height: 410px; opacity: 0; }
+  .ocard img { width: 300px; height: 360px; object-fit: cover; border-radius: 14px; box-shadow: 0 10px 26px rgba(40,30,20,0.18); }
+  .ocard span { position: absolute; left: 0; right: 0; top: 368px; text-align: center; font: 700 26px Nunito, sans-serif; color: #f3f7f5;
+    background: #1d1f1e; border-radius: 8px; padding: 4px 0; }
+  .evo { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; opacity: 0; background: #eef1ef; }
+  .evo img { position: absolute; left: 560px; top: 110px; width: 800px; height: 800px; object-fit: contain; border-radius: 28px; }
+  .stage { opacity: 0; position: absolute; left: 112px; top: 30px; font: 600 30px 'JetBrains Mono', monospace; color: #2f6b4c;
+    background: rgba(246,251,248,0.92); padding: 6px 14px; border-radius: 8px; }
+  .flash { position: absolute; inset: 0; background: #ffffff; opacity: 0; pointer-events: none; }
+  .vidwrap { position: absolute; inset: 0; opacity: 0; }
+  .title { position: absolute; left: 0; right: 0; top: 110px; text-align: center; font: 800 96px Nunito, sans-serif; color: #14201a; opacity: 0; }
+
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1920" data-height="1080">
+    <div id="s05-wall" class="wallcam">
+      <div id="s05-o0" class="ocard" style="left:150px;top:30px"><img src="assets/objects/01-football-boots.jpg" /><span>Football</span></div>
+      <div id="s05-o1" class="ocard" style="left:480px;top:30px"><img src="assets/objects/02-dragon-plush.jpg" /><span>comfort</span></div>
+      <div id="s05-o2" class="ocard" style="left:810px;top:30px"><img src="assets/objects/03-pinboard.jpg" /><span>memories</span></div>
+      <div id="s05-o3" class="ocard" style="left:1140px;top:30px"><img src="assets/objects/04-plasters.jpg" /><span>Football</span></div>
+      <div id="s05-o4" class="ocard" style="left:1470px;top:30px"><img src="assets/objects/05-airpods.jpg" /><span>on the go</span></div>
+      <div id="s05-o5" class="ocard" style="left:150px;top:450px"><img src="assets/objects/06-hair-tie.jpg" /><span>tie my hair up</span></div>
+      <div id="s05-o6" class="ocard" style="left:480px;top:450px"><img src="assets/objects/07-macbook-air.jpg" /><span>my work</span></div>
+      <div id="s05-o7" class="ocard" style="left:810px;top:450px"><img src="assets/objects/08-water-bottle.jpg" /><span>stay hydrated</span></div>
+      <div id="s05-o8" class="ocard" style="left:1140px;top:450px"><img src="assets/objects/09-caraval-book.jpg" /><span>favourite book</span></div>
+      <div id="s05-o9" class="ocard" style="left:1470px;top:450px"><img src="assets/objects/10-toothbrush.jpg" /><span>hygiene</span></div>
+    </div>
+    <div id="s05-e0" class="evo"><img src="assets/evolution/design-a.jpg" /></div>
+    <div id="s05-e1" class="evo"><img src="assets/evolution/design-b.jpg" /></div>
+    <div id="s05-e2" class="evo"><img src="assets/evolution/design-c.jpg" /></div>
+    <div id="s05-e3" class="evo"><img src="assets/evolution/design-d.jpg" /></div>
+    <div id="s05-e4" class="evo"><img src="assets/evolution/design-e.jpg" /></div>
+    <div id="s05-e5" class="evo"><img src="assets/evolution/design-f.jpg" /></div>
+    <div id="s05-e6" class="evo"><img src="assets/evolution/design-g.jpg" /></div>
+    <div id="s05-e7" class="evo"><img src="assets/evolution/design-h.jpg" /></div>
+    <div id="s05-e8" class="evo"><img src="assets/evolution/design-j.jpg" /></div>
+    <div id="s05-e9" class="evo"><img src="assets/evolution/design-hero.png" /></div>
+    <div id="s05-e10" class="evo"><img src="assets/evolution/design-i.jpg" /></div>
+    <div id="s05-e11" class="evo"><img src="assets/evolution/gen-meshy.png" /></div>
+    <div id="s05-e12" class="evo"><img src="assets/evolution/gen-tripo.png" /></div>
+    <div id="s05-e13" class="evo"><img src="assets/evolution/views-front.png" /></div>
+    <div id="s05-e14" class="evo"><img src="assets/evolution/v4-s.png" /></div>
+    <div id="s05-e15" class="evo"><img src="assets/evolution/v5-s.png" /></div>
+    <div id="s05-e16" class="evo"><img src="assets/evolution/v7-qtr.png" /></div>
+    <div id="s05-e17" class="evo"><img src="assets/evolution/bp-front.png" /></div>
+    <div id="s05-e18" class="evo"><img src="assets/evolution/v10-front.png" /></div>
+    <div id="s05-e19" class="evo"><img src="assets/evolution/v11-front.png" /></div>
+    <div id="s05-e20" class="evo"><img src="assets/evolution/v12-front.png" /></div>
+    <div id="s05-e21" class="evo"><img src="assets/evolution/v13-front.png" /></div>
+    <div id="s05-e22" class="evo"><img src="assets/evolution/v14-front.png" /></div>
+    <div id="s05-e23" class="evo"><img src="assets/evolution/v15-front.png" /></div>
+    <div id="s05-e24" class="evo"><img src="assets/evolution/v16-front.png" /></div>
+    <div id="s05-e25" class="evo"><img src="assets/evolution/v17-front.png" /></div>
+    <div id="s05-e26" class="evo"><img src="assets/evolution/v18-front.png" /></div>
+    <div id="s05-e27" class="evo"><img src="assets/evolution/v19-front.png" /></div>
+    <div id="s05-e28" class="evo"><img src="assets/evolution/v20-front.png" /></div>
+    <div id="s05-e29" class="evo"><img src="assets/evolution/v21-front.png" /></div>
+    <div id="s05-e30" class="evo"><img src="assets/evolution/v22-front.png" /></div>
+    <div id="s05-e31" class="evo"><img src="assets/evolution/v24-front.png" /></div>
+    <div id="s05-e32" class="evo"><img src="assets/evolution/v25-front.png" /></div>
+    <div id="s05-e33" class="evo"><img src="assets/evolution/v26-front.png" /></div>
+    <div id="s05-l0" class="stage">Her objects</div>
+    <div id="s05-l1" class="stage">Her dragon</div>
+    <div id="s05-l2" class="stage">2D directions</div>
+    <div id="s05-l3" class="stage">3D versions, v1 to v26</div>
+    <div id="s05-flash" class="flash"></div>
+    <div id="s05-vid" class="vidwrap"><video id="s05-big" class="clip full" data-start="7.90" data-duration="2.10" data-media-start="1.5" muted playsinline src="assets/rec/big.mp4"></video></div>
+    <div id="s05-title" class="title">Sprig</div>
+    
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#root .ocard", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.6, ease: "expo.out", stagger: 0.06 }, 0.05);
+    tl.to("#root .ocard:not(#s05-o1)", { opacity: 0.25, duration: 0.4 }, 1.25);
+    tl.to("#s05-wall", { scale: 2.760, x: 330, y: 330, transformOrigin: "630px 210px", duration: 1.15, ease: "power2.inOut" }, 1.35);
+    tl.to("#s05-wall", { opacity: 0, duration: 0.05 }, 2.75);
+    tl.set("#s05-e0", { opacity: 1 }, 2.75); tl.fromTo("#s05-e0 img", { scale: 1.04 }, { scale: 1, duration: 0.12, ease: "power2.out" }, 2.75);
+    tl.set("#s05-flash", { opacity: 0.85 }, 2.75); tl.to("#s05-flash", { opacity: 0, duration: 0.25, ease: "power2.out" }, 2.76);
+    tl.set("#s05-e0", { opacity: 0 }, 2.87);
+    tl.set("#s05-e1", { opacity: 1 }, 2.87); tl.fromTo("#s05-e1 img", { scale: 1.04 }, { scale: 1, duration: 0.12, ease: "power2.out" }, 2.87);
+    tl.set("#s05-e1", { opacity: 0 }, 2.99);
+    tl.set("#s05-e2", { opacity: 1 }, 2.99); tl.fromTo("#s05-e2 img", { scale: 1.04 }, { scale: 1, duration: 0.12, ease: "power2.out" }, 2.99);
+    tl.set("#s05-e2", { opacity: 0 }, 3.11);
+    tl.set("#s05-e3", { opacity: 1 }, 3.11); tl.fromTo("#s05-e3 img", { scale: 1.04 }, { scale: 1, duration: 0.12, ease: "power2.out" }, 3.11);
+    tl.set("#s05-e3", { opacity: 0 }, 3.23);
+    tl.set("#s05-e4", { opacity: 1 }, 3.23); tl.fromTo("#s05-e4 img", { scale: 1.04 }, { scale: 1, duration: 0.12, ease: "power2.out" }, 3.23);
+    tl.set("#s05-e4", { opacity: 0 }, 3.35);
+    tl.set("#s05-e5", { opacity: 1 }, 3.35); tl.fromTo("#s05-e5 img", { scale: 1.04 }, { scale: 1, duration: 0.12, ease: "power2.out" }, 3.35);
+    tl.set("#s05-e5", { opacity: 0 }, 3.47);
+    tl.set("#s05-e6", { opacity: 1 }, 3.47); tl.fromTo("#s05-e6 img", { scale: 1.04 }, { scale: 1, duration: 0.12, ease: "power2.out" }, 3.47);
+    tl.set("#s05-e6", { opacity: 0 }, 3.59);
+    tl.set("#s05-e7", { opacity: 1 }, 3.59); tl.fromTo("#s05-e7 img", { scale: 1.04 }, { scale: 1, duration: 0.12, ease: "power2.out" }, 3.59);
+    tl.set("#s05-e7", { opacity: 0 }, 3.71);
+    tl.set("#s05-e8", { opacity: 1 }, 3.71); tl.fromTo("#s05-e8 img", { scale: 1.04 }, { scale: 1, duration: 0.12, ease: "power2.out" }, 3.71);
+    tl.set("#s05-e8", { opacity: 0 }, 3.83);
+    tl.set("#s05-e9", { opacity: 1 }, 3.83); tl.fromTo("#s05-e9 img", { scale: 1.04 }, { scale: 1, duration: 0.12, ease: "power2.out" }, 3.83);
+    tl.set("#s05-e9", { opacity: 0 }, 3.95);
+    tl.set("#s05-e10", { opacity: 1 }, 3.95); tl.fromTo("#s05-e10 img", { scale: 1.04 }, { scale: 1, duration: 0.45, ease: "power2.out" }, 3.95);
+    tl.set("#s05-e10", { opacity: 0 }, 4.40);
+    tl.set("#s05-e11", { opacity: 1 }, 4.40); tl.fromTo("#s05-e11 img", { scale: 1.04 }, { scale: 1, duration: 0.16, ease: "power2.out" }, 4.40);
+    tl.set("#s05-flash", { opacity: 0.85 }, 4.40); tl.to("#s05-flash", { opacity: 0, duration: 0.25, ease: "power2.out" }, 4.41);
+    tl.set("#s05-e11", { opacity: 0 }, 4.56);
+    tl.set("#s05-e12", { opacity: 1 }, 4.56); tl.fromTo("#s05-e12 img", { scale: 1.04 }, { scale: 1, duration: 0.16, ease: "power2.out" }, 4.56);
+    tl.set("#s05-e12", { opacity: 0 }, 4.72);
+    tl.set("#s05-e13", { opacity: 1 }, 4.72); tl.fromTo("#s05-e13 img", { scale: 1.04 }, { scale: 1, duration: 0.13, ease: "power2.out" }, 4.72);
+    tl.set("#s05-e13", { opacity: 0 }, 4.85);
+    tl.set("#s05-e14", { opacity: 1 }, 4.85); tl.fromTo("#s05-e14 img", { scale: 1.04 }, { scale: 1, duration: 0.12, ease: "power2.out" }, 4.85);
+    tl.set("#s05-e14", { opacity: 0 }, 4.97);
+    tl.set("#s05-e15", { opacity: 1 }, 4.97); tl.fromTo("#s05-e15 img", { scale: 1.04 }, { scale: 1, duration: 0.12, ease: "power2.out" }, 4.97);
+    tl.set("#s05-e15", { opacity: 0 }, 5.09);
+    tl.set("#s05-e16", { opacity: 1 }, 5.09); tl.fromTo("#s05-e16 img", { scale: 1.04 }, { scale: 1, duration: 0.13, ease: "power2.out" }, 5.09);
+    tl.set("#s05-e16", { opacity: 0 }, 5.22);
+    tl.set("#s05-e17", { opacity: 1 }, 5.22); tl.fromTo("#s05-e17 img", { scale: 1.04 }, { scale: 1, duration: 0.13, ease: "power2.out" }, 5.22);
+    tl.set("#s05-e17", { opacity: 0 }, 5.35);
+    tl.set("#s05-e18", { opacity: 1 }, 5.35); tl.fromTo("#s05-e18 img", { scale: 1.04 }, { scale: 1, duration: 0.10, ease: "power2.out" }, 5.35);
+    tl.set("#s05-e18", { opacity: 0 }, 5.45);
+    tl.set("#s05-e19", { opacity: 1 }, 5.45); tl.fromTo("#s05-e19 img", { scale: 1.04 }, { scale: 1, duration: 0.10, ease: "power2.out" }, 5.45);
+    tl.set("#s05-e19", { opacity: 0 }, 5.55);
+    tl.set("#s05-e20", { opacity: 1 }, 5.55); tl.fromTo("#s05-e20 img", { scale: 1.04 }, { scale: 1, duration: 0.10, ease: "power2.out" }, 5.55);
+    tl.set("#s05-e20", { opacity: 0 }, 5.65);
+    tl.set("#s05-e21", { opacity: 1 }, 5.65); tl.fromTo("#s05-e21 img", { scale: 1.04 }, { scale: 1, duration: 0.10, ease: "power2.out" }, 5.65);
+    tl.set("#s05-e21", { opacity: 0 }, 5.75);
+    tl.set("#s05-e22", { opacity: 1 }, 5.75); tl.fromTo("#s05-e22 img", { scale: 1.04 }, { scale: 1, duration: 0.10, ease: "power2.out" }, 5.75);
+    tl.set("#s05-e22", { opacity: 0 }, 5.85);
+    tl.set("#s05-e23", { opacity: 1 }, 5.85); tl.fromTo("#s05-e23 img", { scale: 1.04 }, { scale: 1, duration: 0.10, ease: "power2.out" }, 5.85);
+    tl.set("#s05-e23", { opacity: 0 }, 5.95);
+    tl.set("#s05-e24", { opacity: 1 }, 5.95); tl.fromTo("#s05-e24 img", { scale: 1.04 }, { scale: 1, duration: 0.10, ease: "power2.out" }, 5.95);
+    tl.set("#s05-e24", { opacity: 0 }, 6.05);
+    tl.set("#s05-e25", { opacity: 1 }, 6.05); tl.fromTo("#s05-e25 img", { scale: 1.04 }, { scale: 1, duration: 0.10, ease: "power2.out" }, 6.05);
+    tl.set("#s05-e25", { opacity: 0 }, 6.15);
+    tl.set("#s05-e26", { opacity: 1 }, 6.15); tl.fromTo("#s05-e26 img", { scale: 1.04 }, { scale: 1, duration: 0.10, ease: "power2.out" }, 6.15);
+    tl.set("#s05-e26", { opacity: 0 }, 6.25);
+    tl.set("#s05-e27", { opacity: 1 }, 6.25); tl.fromTo("#s05-e27 img", { scale: 1.04 }, { scale: 1, duration: 0.10, ease: "power2.out" }, 6.25);
+    tl.set("#s05-e27", { opacity: 0 }, 6.35);
+    tl.set("#s05-e28", { opacity: 1 }, 6.35); tl.fromTo("#s05-e28 img", { scale: 1.04 }, { scale: 1, duration: 0.10, ease: "power2.out" }, 6.35);
+    tl.set("#s05-e28", { opacity: 0 }, 6.45);
+    tl.set("#s05-e29", { opacity: 1 }, 6.45); tl.fromTo("#s05-e29 img", { scale: 1.04 }, { scale: 1, duration: 0.10, ease: "power2.out" }, 6.45);
+    tl.set("#s05-e29", { opacity: 0 }, 6.55);
+    tl.set("#s05-e30", { opacity: 1 }, 6.55); tl.fromTo("#s05-e30 img", { scale: 1.04 }, { scale: 1, duration: 0.10, ease: "power2.out" }, 6.55);
+    tl.set("#s05-e30", { opacity: 0 }, 6.65);
+    tl.set("#s05-e31", { opacity: 1 }, 6.65); tl.fromTo("#s05-e31 img", { scale: 1.04 }, { scale: 1, duration: 0.10, ease: "power2.out" }, 6.65);
+    tl.set("#s05-e31", { opacity: 0 }, 6.75);
+    tl.set("#s05-e32", { opacity: 1 }, 6.75); tl.fromTo("#s05-e32 img", { scale: 1.04 }, { scale: 1, duration: 0.10, ease: "power2.out" }, 6.75);
+    tl.set("#s05-e32", { opacity: 0 }, 6.85);
+    tl.set("#s05-e33", { opacity: 1 }, 6.85); tl.fromTo("#s05-e33 img", { scale: 1.04 }, { scale: 1, duration: 1.00, ease: "power2.out" }, 6.85);
+    tl.set("#s05-flash", { opacity: 0.85 }, 6.85); tl.to("#s05-flash", { opacity: 0, duration: 0.25, ease: "power2.out" }, 6.86);
+    tl.set("#s05-l0", { opacity: 1 }, 0.20); tl.set("#s05-l0", { opacity: 0 }, 1.35);
+    tl.set("#s05-l1", { opacity: 1 }, 1.35); tl.set("#s05-l1", { opacity: 0 }, 2.75);
+    tl.set("#s05-l2", { opacity: 1 }, 2.75); tl.set("#s05-l2", { opacity: 0 }, 4.40);
+    tl.set("#s05-l3", { opacity: 1 }, 4.40); tl.set("#s05-l3", { opacity: 0 }, 7.85);
+    tl.fromTo("#s05-title", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2 }, 6.95);
+    tl.set("#s05-e33", { opacity: 0 }, 7.90);
+    tl.fromTo("#s05-vid", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 7.90);
+    window.__timelines["s05"] = tl;
+  </script>
+</template>

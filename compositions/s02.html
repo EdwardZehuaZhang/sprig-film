@@ -1,0 +1,36 @@
+<template>
+  <style>
+
+  #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+  .shot-tag { position: absolute; right: 112px; top: 64px; font: 500 28px 'JetBrains Mono', monospace; color: var(--tag-ink, #2f6b4c);
+    background: var(--tag-bg, rgba(246,251,248,0.92)); padding: 6px 12px; border-radius: 8px; letter-spacing: 0.02em; }
+  .value-tag { position: absolute; left: 112px; top: 64px; font: 600 28px Nunito, sans-serif; color: #14201a;
+    background: #96d0b3; padding: 8px 16px; border-radius: 999px; }
+  .note-tag { position: absolute; left: 112px; top: 126px; font: 500 28px 'JetBrains Mono', monospace; color: #8a4b12;
+    background: rgba(255,242,224,0.95); padding: 6px 12px; border-radius: 8px; }
+  .full { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+
+  #root { --tag-ink:#96d0b3; --tag-bg:rgba(20,32,26,0.85); }
+
+  #root { background: #000; }
+  .vidwrap { position: absolute; inset: 0; }
+  .vidwrap video { object-fit: cover; }
+
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1920" data-height="1080">
+    <audio id="s02-sound" data-start="0" data-duration="12" data-volume="0.35" src="assets/gen/s02-sound.mp3"></audio>
+    <div id="s02-w0" class="vidwrap"><video id="s02-v0" class="clip full" data-start="0" data-duration="6.8" data-media-start="0" data-playback-rate="0.735" muted playsinline src="assets/gen/s02.mp4"></video></div>
+    <div id="s02-w1" class="vidwrap"><video id="s02-v1" class="clip full" data-start="6.0" data-duration="5.43" data-media-start="0" muted playsinline src="assets/gen/s02-boots-slow.mp4"></video></div>
+    <div id="s02-wash" class="full" style="background:#f3f7f5;opacity:0"></div>
+    
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s02-w1", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "power1.inOut" }, 6.0);
+    tl.fromTo("#s02-w0", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 0);
+    tl.fromTo("#s02-w0", { scale: 1.0 }, { scale: 1.12, duration: 7.2, ease: "none", transformOrigin: "50% 55%" }, 0);
+    tl.fromTo("#s02-w1", { scale: 1.08 }, { scale: 1.16, duration: 5.6, ease: "none", transformOrigin: "40% 65%" }, 6.0);
+    tl.to("#s02-wash", { opacity: 1, duration: 0.6, ease: "power1.inOut" }, 10.8);
+    window.__timelines["s02"] = tl;
+  </script>
+</template>

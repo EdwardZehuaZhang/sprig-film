@@ -1,0 +1,50 @@
+<template>
+  <style>
+
+  #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+  .shot-tag { position: absolute; right: 112px; top: 64px; font: 500 28px 'JetBrains Mono', monospace; color: var(--tag-ink, #2f6b4c);
+    background: var(--tag-bg, rgba(246,251,248,0.92)); padding: 6px 12px; border-radius: 8px; letter-spacing: 0.02em; }
+  .value-tag { position: absolute; left: 112px; top: 64px; font: 600 28px Nunito, sans-serif; color: #14201a;
+    background: #96d0b3; padding: 8px 16px; border-radius: 999px; }
+  .note-tag { position: absolute; left: 112px; top: 126px; font: 500 28px 'JetBrains Mono', monospace; color: #8a4b12;
+    background: rgba(255,242,224,0.95); padding: 6px 12px; border-radius: 8px; }
+  .full { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+
+  #root {  }
+
+  #root { background: #f3f7f5; }
+  .lhs { position: absolute; left: 150px; top: 200px; width: 560px; text-align: center; }
+  .sp { width: 300px; height: 278px; }
+  .nm { font: 800 128px/1 Nunito, sans-serif; color: #14201a; margin-top: 22px; }
+  .tg { font: 500 32px/1.35 Inter, sans-serif; color: #58675f; margin-top: 20px; }
+  .rhs { position: absolute; left: 800px; right: 150px; top: 190px; display: grid; gap: 0; }
+  .q { padding: 30px 0; border-top: 2px solid #d6e2dc; }
+  .q:last-child { border-bottom: 2px solid #d6e2dc; }
+  .q b { display: block; font: 800 40px Nunito, sans-serif; color: #2f7a55; }
+  .q span { display: block; font: 500 33px/1.4 Inter, sans-serif; color: #14201a; margin-top: 10px; }
+  .by { position: absolute; left: 0; right: 0; top: 70px; text-align: center; font: 500 28px Inter, sans-serif; color: #7c8a83; }
+
+  </style>
+  <div id="root" data-composition-id="s15" data-width="1920" data-height="1080">
+    <div class="lhs">
+      <img id="s15-sprig" class="sp" src="assets/sprig/sprig-s.png" />
+      <div id="s15-name" class="nm">Sprig</div>
+      <div id="s15-tag" class="tg">a desktop pet whose job is to get her off the laptop</div>
+    </div>
+    <div class="rhs">
+      <div class="q" id="s15-q0"><b>What is it?</b><span>A pet on her laptop that pulls her away from it: a timer, a nudge to stand up, photos with friends, a Saturday off.</span></div>
+      <div class="q" id="s15-q1"><b>Why the future?</b><span>By 2056 her devices read her mood and keep everything.</span></div>
+      <div class="q" id="s15-q2"><b>Why a good life?</b><span>Being online works against her values. Sprig helps all six.</span></div>
+    </div>
+    <div id="s15-by" class="by">Signs of Life · Edward Zhang · ID3108 AY26/27</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#root .lhs", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.8, ease: "expo.out" }, 0.1);
+    tl.fromTo("#s15-q0", { opacity: 0, x: 30 }, { opacity: 1, x: 0, duration: 0.6, ease: "expo.out" }, 0.4);
+    tl.fromTo("#s15-q1", { opacity: 0, x: 30 }, { opacity: 1, x: 0, duration: 0.6, ease: "expo.out" }, 0.55);
+    tl.fromTo("#s15-q2", { opacity: 0, x: 30 }, { opacity: 1, x: 0, duration: 0.6, ease: "expo.out" }, 0.7);
+    tl.fromTo("#s15-by", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 1.2);
+    window.__timelines["s15"] = tl;
+  </script>
+</template>

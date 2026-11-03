@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8">
+<script type="importmap">{ "imports": { "three": "file:///Users/edward/Github/EdwardZehuaZhang/sprig-desktop-pet/node_modules/three/build/three.module.js", "three/addons/": "file:///Users/edward/Github/EdwardZehuaZhang/sprig-desktop-pet/node_modules/three/examples/jsm/" } }</script>
+<style>html,body{margin:0;background:#dcd8d1}canvas{position:absolute;left:0;top:0;width:1200px;height:300px}</style></head><body>
+<canvas id="c"></canvas>
+<script type="module">
+import { createModel } from "file:///Users/edward/Github/EdwardZehuaZhang/sprig-desktop-pet/renderer/model.js";
+const q = new URLSearchParams(location.search);
+const data = await window.pose.model();
+const views = [0, 45, 90, 135, 180];
+const ms = [];
+for (let i = 0; i < views.length; i++) {
+  const c = document.createElement("canvas"); c.style.left = (i * 240) + "px"; c.style.width = "240px"; c.style.height = "300px"; document.body.appendChild(c);
+  const m = await createModel(c, data); c.getContext;  m.resize(240, 300, 6); ms.push(m);
+}
+const clip = q.get("clip") || "pull";
+for (let k = 0; k < 120; k++) ms.forEach((m, i) => m.update(1/60, { pos: { x: 120, y: 270 }, facing: views[i], clip, speed: clip === "walk" ? 50 : 0 }));
+ms.forEach(m => m.render()); window.shots = [...document.querySelectorAll("canvas")].slice(1).map(c => c.toDataURL());
+window.ready = true;
+</script></body></html>

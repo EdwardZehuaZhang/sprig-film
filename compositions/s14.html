@@ -1,0 +1,107 @@
+<template>
+  <style>
+
+  #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+  .shot-tag { position: absolute; right: 112px; top: 64px; font: 500 28px 'JetBrains Mono', monospace; color: var(--tag-ink, #2f6b4c);
+    background: var(--tag-bg, rgba(246,251,248,0.92)); padding: 6px 12px; border-radius: 8px; letter-spacing: 0.02em; }
+  .value-tag { position: absolute; left: 112px; top: 64px; font: 600 28px Nunito, sans-serif; color: #14201a;
+    background: #96d0b3; padding: 8px 16px; border-radius: 999px; }
+  .note-tag { position: absolute; left: 112px; top: 126px; font: 500 28px 'JetBrains Mono', monospace; color: #8a4b12;
+    background: rgba(255,242,224,0.95); padding: 6px 12px; border-radius: 8px; }
+  .full { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+
+  #root {  }
+
+  #root { background: #f3f7f5; }
+  .grid polygon, .grid line { stroke: #cdd8d3; stroke-width: 2; fill: none; }
+  .shape { fill: rgba(150,208,179,0.38); stroke: #4e9671; stroke-width: 4; stroke-linejoin: round; }
+  .chip { position: absolute; transform: translate(-50%, -50%); }
+  .chip span { display: inline-block; white-space: nowrap; font: 700 28px Nunito, sans-serif; color: #14201a; background: #ffffff;
+    padding: 10px 18px; border-radius: 999px; box-shadow: 0 4px 14px rgba(20,50,35,0.10); }
+  .q { position: absolute; left: 1190px; right: 120px; top: 150px; font: 800 54px/1.12 Nunito, sans-serif; color: #14201a; }
+  .q .w { display: inline-block; }
+  .stats { position: absolute; left: 1190px; right: 120px; top: 420px; display: grid; gap: 22px; }
+  .stat { opacity: 0; }
+  .big { font: 800 92px/1 Nunito, sans-serif; color: #2f7a55; font-variant-numeric: tabular-nums; }
+  .mid { font: 800 52px/1.05 Nunito, sans-serif; color: #14201a; font-variant-numeric: tabular-nums; }
+  .lab { font: 500 28px Inter, sans-serif; color: #58675f; margin-top: 6px; }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .src { font: 500 20px/1.35 'JetBrains Mono', monospace; color: #7c8a83; opacity: 0; }
+
+  #s14-chart { position: absolute; inset: 0; }
+  .sub { position: absolute; transform: translate(-50%, 0); white-space: nowrap; font: 600 28px Inter, sans-serif; color: #2f7a55; opacity: 0; }
+  .tally { position: absolute; left: 1250px; right: 120px; top: 330px; }
+  .tl { position: absolute; top: 0; font: 700 44px Nunito, sans-serif; color: #58675f; }
+  #s14-l1 { opacity: 0; color: #2f7a55; }
+  .tn { position: absolute; top: 70px; font: 800 170px/1 Nunito, sans-serif; color: #14201a; font-variant-numeric: tabular-nums; }
+  .tlab { position: absolute; top: 260px; font: 500 34px Inter, sans-serif; color: #58675f; }
+  .say { position: absolute; left: 160px; right: 160px; top: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; gap: 40px; }
+  .ln { font: 800 72px/1.1 Nunito, sans-serif; color: #14201a; }
+  #s14-a { color: #8b8680; }
+  .w { display: inline-block; opacity: 0; }
+  .acc { color: #2f7a55; }
+  #s14-bg { object-fit: cover; opacity: 0; }
+  .dim { background: rgba(10,16,13,0.45); opacity: 0; }
+  .bigq { position: absolute; left: 120px; right: 120px; top: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center;
+    text-align: center; font: 800 110px/1.12 Nunito, sans-serif; color: #ffffff; text-shadow: 0 4px 30px rgba(0,0,0,0.35); }
+
+  </style>
+  <div id="root" data-composition-id="s14" data-width="1920" data-height="1080">
+    <div id="s14-chart">
+      <svg class="full" viewBox="0 0 1920 1080">
+        <g class="grid"><polygon points="600.0,417.5 671.4,458.8 671.4,541.2 600.0,582.5 528.6,541.2 528.6,458.8" /><polygon points="600.0,335.0 742.9,417.5 742.9,582.5 600.0,665.0 457.1,582.5 457.1,417.5" /><polygon points="600.0,250.0 816.5,375.0 816.5,625.0 600.0,750.0 383.5,625.0 383.5,375.0" /><line x1="600" y1="500" x2="600" y2="250" /><line x1="600" y1="500" x2="817" y2="375" /><line x1="600" y1="500" x2="817" y2="625" /><line x1="600" y1="500" x2="600" y2="750" /><line x1="600" y1="500" x2="383" y2="625" /><line x1="600" y1="500" x2="383" y2="375" /></g>
+        <polygon id="s14-shape" class="shape" points="600.0,425.0 665.0,462.5 639.0,522.5 600.0,575.0 561.0,522.5 535.0,462.5" />
+      </svg>
+      <div class="chip" style="left:600px;top:188px"><span id="s14-c0" style="background:#e4e2de;color:#8b8680">Independence</span></div><div class="chip" style="left:896px;top:344px"><span id="s14-c1" style="background:#e4e2de;color:#8b8680">Self-Acceptance</span></div><div class="chip" style="left:896px;top:656px"><span id="s14-c2" style="background:#e4e2de;color:#8b8680">Making Memories</span></div><div class="chip" style="left:600px;top:812px"><span id="s14-c3" style="background:#e4e2de;color:#8b8680">Private Peace</span></div><div class="chip" style="left:304px;top:656px"><span id="s14-c4" style="background:#e4e2de;color:#8b8680">Authentic Relations</span></div><div class="chip" style="left:304px;top:344px"><span id="s14-c5" style="background:#e4e2de;color:#8b8680">Active Curation</span></div>
+      <div class="sub" id="s14-u0" style="left:600px;top:104px">Saturday, lid shut</div><div class="sub" id="s14-u1" style="left:896px;top:260px">he doesn&#x27;t mind</div><div class="sub" id="s14-u2" style="left:896px;top:690px">the match day photo</div><div class="sub" id="s14-u3" style="left:600px;top:846px">the focus timer</div><div class="sub" id="s14-u4" style="left:304px;top:690px">a photo from Mia</div><div class="sub" id="s14-u5" style="left:304px;top:260px">one old photo a week</div>
+      <div class="tally">
+        <div id="s14-l0" class="tl">Online all the time</div>
+        <div id="s14-l1" class="tl">With Sprig</div>
+        <div class="tn"><span id="s14-n">0</span> of 6</div>
+        <div class="tlab">of her values helped</div>
+      </div>
+    </div>
+    <div id="s14-say" class="say">
+      <div class="ln" id="s14-a"><span class="w">Every</span> <span class="w">app</span> <span class="w">on</span> <span class="w">her</span> <span class="w">laptop</span> <span class="w">wants</span> <span class="w">her</span> <span class="w">to</span> <span class="w">stay.</span></div>
+      <div class="ln" id="s14-b"><span class="w">Sprig</span> <span class="w">is</span> <span class="w">the</span> <span class="w">one</span> <span class="w">that</span> <span class="w">wants</span> <span class="w">her</span> <span class="w">to</span> <span class="w acc">leave.</span></div>
+    </div>
+    <img id="s14-bg" class="full" src="assets/gen/s13-end.jpg" />
+    <div id="s14-dim" class="full dim"></div>
+    <div id="s14-q" class="bigq"><div><span class="w">When</span> <span class="w">did</span> <span class="w">you</span> <span class="w">last</span> <span class="w">spend</span></div><div><span class="w">an</span> <span class="w">afternoon</span> <span class="w">offline?</span></div></div>
+    
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s14-chart", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.35, ease: "power2.out" }, 0.1);
+    tl.fromTo("#root .tally", { opacity: 0, x: 30 }, { opacity: 1, x: 0, duration: 0.6, ease: "expo.out" }, 0.4);
+    tl.to("#s14-shape", { attr: { points: "600.0,425.0 665.0,462.5 639.0,522.5 600.0,740.0 561.0,522.5 535.0,462.5" }, duration: 0.45, ease: "power3.out" }, 1.70);
+    tl.to("#s14-c3", { backgroundColor: "#96d0b3", color: "#14201a", scale: 1.08, duration: 0.25, ease: "power2.out" }, 1.70);
+    tl.fromTo("#s14-u3", { opacity: 0, y: -8 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out" }, 1.75);
+    tl.to("#s14-shape", { attr: { points: "600.0,260.0 665.0,462.5 639.0,522.5 600.0,740.0 561.0,522.5 535.0,462.5" }, duration: 0.45, ease: "power3.out" }, 2.25);
+    tl.to("#s14-c0", { backgroundColor: "#96d0b3", color: "#14201a", scale: 1.08, duration: 0.25, ease: "power2.out" }, 2.25);
+    tl.fromTo("#s14-u0", { opacity: 0, y: -8 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out" }, 2.30);
+    tl.to("#s14-shape", { attr: { points: "600.0,260.0 665.0,462.5 639.0,522.5 600.0,740.0 561.0,522.5 392.2,380.0" }, duration: 0.45, ease: "power3.out" }, 2.80);
+    tl.to("#s14-c5", { backgroundColor: "#96d0b3", color: "#14201a", scale: 1.08, duration: 0.25, ease: "power2.out" }, 2.80);
+    tl.fromTo("#s14-u5", { opacity: 0, y: -8 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out" }, 2.85);
+    tl.to("#s14-shape", { attr: { points: "600.0,260.0 807.8,380.0 639.0,522.5 600.0,740.0 561.0,522.5 392.2,380.0" }, duration: 0.45, ease: "power3.out" }, 3.35);
+    tl.to("#s14-c1", { backgroundColor: "#96d0b3", color: "#14201a", scale: 1.08, duration: 0.25, ease: "power2.out" }, 3.35);
+    tl.fromTo("#s14-u1", { opacity: 0, y: -8 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out" }, 3.40);
+    tl.to("#s14-shape", { attr: { points: "600.0,260.0 807.8,380.0 639.0,522.5 600.0,740.0 392.2,620.0 392.2,380.0" }, duration: 0.45, ease: "power3.out" }, 3.90);
+    tl.to("#s14-c4", { backgroundColor: "#96d0b3", color: "#14201a", scale: 1.08, duration: 0.25, ease: "power2.out" }, 3.90);
+    tl.fromTo("#s14-u4", { opacity: 0, y: -8 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out" }, 3.95);
+    tl.to("#s14-shape", { attr: { points: "600.0,260.0 807.8,380.0 807.8,620.0 600.0,740.0 392.2,620.0 392.2,380.0" }, duration: 0.45, ease: "power3.out" }, 4.45);
+    tl.to("#s14-c2", { backgroundColor: "#96d0b3", color: "#14201a", scale: 1.08, duration: 0.25, ease: "power2.out" }, 4.45);
+    tl.fromTo("#s14-u2", { opacity: 0, y: -8 }, { opacity: 1, y: 0, duration: 0.3, ease: "expo.out" }, 4.50);
+    tl.to("#s14-shape", { fill: "rgba(150,208,179,0.55)", duration: 0.6 }, 1.70);
+    tl.to("#s14-l0", { opacity: 0, duration: 0.2 }, 1.70); tl.to("#s14-l1", { opacity: 1, duration: 0.25 }, 1.85);
+    const s14n = { v: 0 }; tl.to(s14n, { v: 6, duration: 2.85, ease: "none", onUpdate: () => { document.getElementById("s14-n").textContent = Math.round(s14n.v); } }, 1.70);
+    tl.to("#s14-chart", { opacity: 0, filter: "blur(8px)", duration: 0.2 }, 6.30);
+    tl.fromTo("#s14-a .w", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, stagger: 0.067 }, 6.60);
+    tl.fromTo("#s14-b .w", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, stagger: 0.067 }, 8.30);
+    tl.to("#s14-say", { opacity: 0, filter: "blur(8px)", duration: 0.2 }, 11.50);
+    tl.fromTo("#s14-bg", { opacity: 0, scale: 1.04 }, { opacity: 1, scale: 1.0, duration: 1.0, ease: "power2.out" }, 11.60);
+    tl.fromTo("#s14-dim", { opacity: 0 }, { opacity: 1, duration: 0.8 }, 11.80);
+    tl.fromTo("#s14-q .w", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, stagger: 0.08 }, 12.10);
+    window.__timelines["s14"] = tl;
+  </script>
+</template>

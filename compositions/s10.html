@@ -1,0 +1,47 @@
+<template>
+  <style>
+
+  #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+  .shot-tag { position: absolute; right: 112px; top: 64px; font: 500 28px 'JetBrains Mono', monospace; color: var(--tag-ink, #2f6b4c);
+    background: var(--tag-bg, rgba(246,251,248,0.92)); padding: 6px 12px; border-radius: 8px; letter-spacing: 0.02em; }
+  .value-tag { position: absolute; left: 112px; top: 64px; font: 600 28px Nunito, sans-serif; color: #14201a;
+    background: #96d0b3; padding: 8px 16px; border-radius: 999px; }
+  .note-tag { position: absolute; left: 112px; top: 126px; font: 500 28px 'JetBrains Mono', monospace; color: #8a4b12;
+    background: rgba(255,242,224,0.95); padding: 6px 12px; border-radius: 8px; }
+  .full { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+
+  #root {  }
+
+  #root { background: #dcd8d1; }
+  .pcard { position: absolute; left: 1180px; top: 250px; width: 520px; height: 620px; background: #f6fbf8; border: 3px solid #96d0b3; border-radius: 36px;
+    box-shadow: 0 12px 36px rgba(20,50,35,0.25); padding: 22px 26px; display: flex; flex-direction: column; gap: 18px; }
+  .ptop { display: flex; justify-content: space-between; font: 700 28px Inter, sans-serif; color: #4e9671; }
+  .photo { flex: 1; min-height: 0; width: 100%; border-radius: 24px; object-fit: cover; }
+  .pmsg { font: 500 28px/1.3 Inter, sans-serif; color: #14201a; text-align: center; margin: 0; }
+  .pmsg small { font-size: 28px; color: #58675f; }
+  .prow { display: flex; gap: 14px; }
+  .pb { flex: 1; height: 62px; border-radius: 31px; border: 3px solid #96d0b3; display: grid; place-items: center; font: 700 28px Inter, sans-serif; color: #14201a; }
+  .pb.go { background: #96d0b3; }
+
+  </style>
+  <div id="root" data-composition-id="s10" data-width="1920" data-height="1080">
+    <img class="full" id="s10-bg" src="assets/rec/desk-still.jpg" />
+    <div id="s10-card" class="pcard">
+      <div class="ptop"><b>Sprig found this</b><span>&times;</span></div>
+      <img class="photo" src="assets/gen/match-day.jpg" />
+      <p class="pmsg">From March, two years ago.<br/><small>Send it to the team and see how they're doing?</small></p>
+      <div class="prow"><div class="pb">Not now</div><div class="pb go" id="s10-print">Send it</div></div>
+    </div>
+    <div class="value-tag" id="s10-value">Active Curation · Authentic Relations</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s10-card", { x: 900 }, { x: 0, duration: 1.4, ease: "power2.out" }, 0.3);
+    tl.fromTo("#s10-print", { scale: 1 }, { scale: 0.94, duration: 0.12, yoyo: true, repeat: 1 }, 3.6);
+    tl.to("#s10-print", { backgroundColor: "#4e9671", color: "#ffffff", duration: 0.2 }, 3.7);
+    tl.set("#s10-print", { textContent: "Sent" }, 3.9);
+    tl.fromTo("#s10-card", { rotation: 0 }, { rotation: -1.5, duration: 2.4, ease: "sine.inOut" }, 4.4);
+    tl.to("#s10-card", { y: -40, opacity: 0, duration: 0.6, ease: "power2.in" }, 8.9);
+    window.__timelines["s10"] = tl;
+  </script>
+</template>

@@ -1,0 +1,30 @@
+<template>
+  <style>
+
+  #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+  .shot-tag { position: absolute; right: 112px; top: 64px; font: 500 28px 'JetBrains Mono', monospace; color: var(--tag-ink, #2f6b4c);
+    background: var(--tag-bg, rgba(246,251,248,0.92)); padding: 6px 12px; border-radius: 8px; letter-spacing: 0.02em; }
+  .value-tag { position: absolute; left: 112px; top: 64px; font: 600 28px Nunito, sans-serif; color: #14201a;
+    background: #96d0b3; padding: 8px 16px; border-radius: 999px; }
+  .note-tag { position: absolute; left: 112px; top: 126px; font: 500 28px 'JetBrains Mono', monospace; color: #8a4b12;
+    background: rgba(255,242,224,0.95); padding: 6px 12px; border-radius: 8px; }
+  .full { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+
+  #root {  }
+
+  #root { background: #f3f7f5; }
+  .sp { position: absolute; left: 846px; top: 250px; width: 228px; height: 211px; }
+  .ty { position: absolute; left: 0; right: 0; top: 500px; text-align: center; font: 800 120px Nunito, sans-serif; color: #14201a; }
+
+  </style>
+  <div id="root" data-composition-id="s16" data-width="1920" data-height="1080">
+    <img id="s16-sprig" class="sp" src="assets/sprig/sprig-s.png" />
+    <div id="s16-t" class="ty">Thank you</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s16-sprig", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.7, ease: "expo.out" }, 0.1);
+    tl.fromTo("#s16-t", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25 }, 0.3);
+    window.__timelines["s16"] = tl;
+  </script>
+</template>

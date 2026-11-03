@@ -1,0 +1,31 @@
+<template>
+  <style>
+
+  #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+  .shot-tag { position: absolute; right: 112px; top: 64px; font: 500 28px 'JetBrains Mono', monospace; color: var(--tag-ink, #2f6b4c);
+    background: var(--tag-bg, rgba(246,251,248,0.92)); padding: 6px 12px; border-radius: 8px; letter-spacing: 0.02em; }
+  .value-tag { position: absolute; left: 112px; top: 64px; font: 600 28px Nunito, sans-serif; color: #14201a;
+    background: #96d0b3; padding: 8px 16px; border-radius: 999px; }
+  .note-tag { position: absolute; left: 112px; top: 126px; font: 500 28px 'JetBrains Mono', monospace; color: #8a4b12;
+    background: rgba(255,242,224,0.95); padding: 6px 12px; border-radius: 8px; }
+  .full { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+
+  #root {  }
+
+  #root { background: #dcd8d1; }
+  .vidwrap { position: absolute; inset: 0; }
+  .speed { position: absolute; right: 112px; top: 120px; font: 600 28px 'JetBrains Mono', monospace; color: #14201a; background: #f6fbf8; padding: 4px 10px; border-radius: 6px; }
+
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1920" data-height="1080">
+    <div id="s07-c0-wrap" class="vidwrap"><video id="s07-c0" class="clip full" data-start="0" data-duration="4.45" data-media-start="0.3" data-playback-rate="4" muted playsinline src="assets/rec/timer.mp4"></video></div>
+    <div id="s07-c1-wrap" class="vidwrap"><video id="s07-c1" class="clip full" data-start="4" data-duration="11" data-media-start="20.5" data-playback-rate="1.5" muted playsinline src="assets/rec/timer.mp4"></video></div>
+    <div class="value-tag" id="s07-value">Private Peace · Independence</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#s07-c0-wrap", { scale: 1.0, transformOrigin: "960px 540px" }, 0);
+    tl.set("#s07-c1-wrap", { scale: 1.9, transformOrigin: "1920px 830px" }, 0);
+    window.__timelines["s07"] = tl;
+  </script>
+</template>

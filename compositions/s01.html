@@ -1,0 +1,29 @@
+<template>
+  <style>
+
+  #root { position: absolute; inset: 0; overflow: hidden; font-family: Inter, sans-serif; }
+  .shot-tag { position: absolute; right: 112px; top: 64px; font: 500 28px 'JetBrains Mono', monospace; color: var(--tag-ink, #2f6b4c);
+    background: var(--tag-bg, rgba(246,251,248,0.92)); padding: 6px 12px; border-radius: 8px; letter-spacing: 0.02em; }
+  .value-tag { position: absolute; left: 112px; top: 64px; font: 600 28px Nunito, sans-serif; color: #14201a;
+    background: #96d0b3; padding: 8px 16px; border-radius: 999px; }
+  .note-tag { position: absolute; left: 112px; top: 126px; font: 500 28px 'JetBrains Mono', monospace; color: #8a4b12;
+    background: rgba(255,242,224,0.95); padding: 6px 12px; border-radius: 8px; }
+  .full { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+
+  #root { --tag-ink:#96d0b3; --tag-bg:rgba(20,32,26,0.85); }
+
+  #root { background: #000; }
+  .vidwrap { position: absolute; inset: 0; }
+  .vidwrap video { object-fit: cover; }
+
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1920" data-height="1080">
+    <div id="s01-wrap" class="vidwrap"><video id="s01-v" class="clip full" data-start="0" data-duration="8" muted playsinline src="assets/gen/s01.mp4"></video></div>
+    
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.to("#s01-wrap", { opacity: 0, duration: 0.4 }, 7.6);
+    window.__timelines["s01"] = tl;
+  </script>
+</template>
